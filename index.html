@@ -44,7 +44,6 @@
   --creme:#fdf6ee;
   --creme-78:rgba(253,246,238,.78);
   --creme-52:rgba(253,246,238,.52);
-  --creme-30:rgba(253,246,238,.3);
   --linha:rgba(253,246,238,.14);
   --linha-forte:rgba(253,246,238,.24);
   --linha-escura:rgba(87,26,30,.18);
@@ -77,6 +76,11 @@ a{color:inherit;text-decoration:none}
 h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.005em}
 p{margin:0}
 ::selection{background:var(--azul);color:var(--vinho)}
+html{scrollbar-color:var(--vinho-luz) var(--cacau);scrollbar-width:thin}
+::-webkit-scrollbar{width:11px;height:11px}
+::-webkit-scrollbar-track{background:var(--cacau)}
+::-webkit-scrollbar-thumb{background:var(--vinho-luz);border:2px solid var(--cacau);border-radius:6px}
+::-webkit-scrollbar-thumb:hover{background:var(--azul)}
 :focus-visible{outline:2px solid var(--azul);outline-offset:3px;border-radius:2px}
 
 .wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad);position:relative;z-index:2}
@@ -163,7 +167,7 @@ header.solid{background:rgba(21,7,5,.88);backdrop-filter:blur(14px);border-botto
 .rail::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--linha);transform:translateX(-50%)}
 .rail a{
   position:relative;width:36px;height:36px;display:flex;align-items:center;justify-content:center;
-  font-family:var(--mono);font-size:.72rem;color:var(--creme-30);transition:color .3s;
+  font-family:var(--mono);font-size:.72rem;color:var(--creme-52);transition:color .3s;
 }
 .rail a::before{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:currentColor;left:50%;top:50%;transform:translate(-50%,-50%) scale(.5);opacity:.5;transition:transform .3s,opacity .3s}
 .rail a span{position:absolute;left:130%;top:50%;transform:translateY(-50%) translateX(-6px);white-space:nowrap;
@@ -195,8 +199,9 @@ header.solid{background:rgba(21,7,5,.88);backdrop-filter:blur(14px);border-botto
 }
 .hero-mono-stage{position:absolute;z-index:1;right:-8%;top:-6%;width:min(64vw,760px);color:var(--creme);opacity:.05;pointer-events:none;will-change:transform,opacity}
 .hero .wrap{position:relative;z-index:2;width:100%}
-.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;flex-wrap:wrap}
-.hero-top .mono-tag{opacity:.7}
+.proof-caption{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;
+  font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;color:var(--creme-52);text-transform:uppercase;
+  margin-top:clamp(3rem,6vw,4.6rem);padding-bottom:.9rem}
 .hero h1{
   font-size:clamp(2.6rem,6.6vw,6rem);
   line-height:1.02;max-width:15ch;margin-top:1.1rem;font-weight:300;
@@ -207,14 +212,14 @@ header.solid{background:rgba(21,7,5,.88);backdrop-filter:blur(14px);border-botto
 .hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.8rem}
 .proof{
   display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
-  margin-top:clamp(3rem,6vw,4.6rem);border-top:1px solid var(--linha);
+  border-top:1px solid var(--linha);
 }
 .proof div{padding:1.6rem 1.8rem 0 0;position:relative}
 .proof div+div{border-left:1px solid var(--linha);padding-left:1.8rem}
 .proof .n{font-family:var(--mono);font-size:.72rem;color:var(--azul);display:block;margin-bottom:.6rem}
 .proof strong{display:block;font-family:var(--serif);font-size:1.36rem;font-weight:500;color:var(--creme)}
 .proof span{display:block;font-size:.87rem;color:var(--creme-52);margin-top:.35rem;line-height:1.55}
-.scroll-cue{writing-mode:vertical-rl;font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;color:var(--creme-30);text-transform:uppercase;display:flex;align-items:center;gap:.6rem}
+.scroll-cue{writing-mode:vertical-rl;font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;color:var(--creme-52);text-transform:uppercase;display:flex;align-items:center;gap:.6rem}
 .scroll-cue::after{content:"";width:1px;height:34px;background:var(--linha-forte)}
 
 /* ---------- diagnóstico (ledger rows) ---------- */
@@ -276,7 +281,7 @@ header.solid{background:rgba(21,7,5,.88);backdrop-filter:blur(14px);border-botto
   transition:background .3s;
 }
 .invest-row:hover{background:rgba(87,26,30,.04)}
-.invest-row .rn{font-family:var(--mono);font-size:.8rem;color:rgba(87,26,30,.45)}
+.invest-row .rn{font-family:var(--mono);font-size:.8rem;color:rgba(87,26,30,.7)}
 .invest-row h3{font-size:1.55rem}
 .invest-row p{font-size:.92rem;color:rgba(87,26,30,.68)}
 .invest-row .valor{font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;color:var(--vinho);white-space:nowrap;text-align:right}
@@ -343,15 +348,17 @@ details .resp{padding:0 3.2rem 1.8rem 2.6rem;color:var(--creme-52);font-size:.97
 /* ---------- cta ---------- */
 .cta{background:var(--vinho);text-align:left;position:relative;overflow:hidden}
 .cta::before{
-  content:"";position:absolute;inset:0;
-  background:radial-gradient(70% 90% at 85% 15%, rgba(145,178,221,.16), transparent 65%);
+  content:"";position:absolute;z-index:0;top:0;right:0;bottom:0;width:min(38vw,460px);
+  background:var(--vinho-luz);
+  clip-path:polygon(38% 0,100% 0,100% 100%,0 100%);
 }
 .cta .wrap{position:relative;z-index:2}
-.cta-top{display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;flex-wrap:wrap}
+.cta-top{display:flex;justify-content:flex-end;align-items:flex-start;gap:2rem;flex-wrap:wrap}
+.cta-colofao{margin-top:2.6rem;font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--creme-52)}
 .cta h2{font-size:clamp(2.3rem,5.6vw,4.2rem);line-height:1.06;max-width:16ch;font-weight:300;margin-top:1rem}
 .cta .lede{margin-top:1.4rem;max-width:52ch}
 .cta-acoes{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:2.4rem}
-.cta-mono{position:absolute;right:-6%;bottom:-30%;width:min(60vw,560px);color:var(--creme);opacity:.05;pointer-events:none}
+.cta-mono{position:absolute;z-index:1;right:-6%;bottom:-30%;width:min(60vw,560px);color:var(--creme);opacity:.05;pointer-events:none}
 
 /* ---------- footer ---------- */
 footer{background:var(--cacau);padding-top:clamp(60px,7vw,88px);padding-bottom:34px;border-top:1px solid var(--linha)}
@@ -365,7 +372,7 @@ footer{background:var(--cacau);padding-top:clamp(60px,7vw,88px);padding-bottom:3
 .foot a:hover{color:var(--creme)}
 .legal{margin-top:clamp(2.6rem,5vw,3.6rem);padding-top:1.6rem;border-top:1px solid var(--linha);
   display:flex;justify-content:space-between;gap:1.2rem;flex-wrap:wrap;
-  font-family:var(--mono);font-size:.72rem;color:rgba(253,246,238,.32)}
+  font-family:var(--mono);font-size:.72rem;color:rgba(253,246,238,.55)}
 @media (max-width:1000px){ .foot-top{grid-template-columns:1fr 1fr} }
 @media (max-width:680px){ .foot-top{grid-template-columns:1fr} }
 
@@ -409,15 +416,18 @@ Garamond display + Symphony/Pinyon Script signature-stamp + Helvetica body
 (pinned) + IBM Plex Mono for every ledger figure and index numeral; a fixed
 roman-numeral rail tracks scroll position; hairline ledger rows replace
 pricing/value/problem cards; services render as an asymmetric "peça" tile
-index, abstract in-palette fields standing in until real casework arrives.
+index, hard-edged duotone/conic color-blocks with hairline grain standing in
+for casework — no radial-gradient halos anywhere on the page.
 STORY: a visitor tired of templated agency sites reads Gamenna as a serious,
 self-documenting operator; moves through a numbered dossier that treats its
 own pricing and proof like a real ledger, not a SaaS pricing page, and leaves
 convinced enough to open WhatsApp.
-FIRST VIEWPORT: cacau ground, the GG monogram cropped huge top-right at 5%
-opacity as texture; a three-line Cormorant headline at 6rem cap with one
-italic azul word; a rotated script signature-stamp beside the CTA pair; a
-hairline proof ledger of three columns with mono index labels closes the view.
+FIRST VIEWPORT: cacau ground, a hard-edged diagonal vinho panel (clip-path,
+no radial glow) behind the GG monogram cropped huge top-right at 5% opacity
+as texture; a three-line Cormorant headline at 6rem cap with one italic azul
+word, no label above it; a rotated script signature-stamp beside the CTA
+pair; a mono dossier caption sitting on the rule above a hairline proof
+ledger of three columns closes the view.
 FORM: fusion of the dealt "Dossiê de Investimento" (lead) and "Índice de
 Estúdio" surface structures, at the user's explicit request; seed key
 88f7acce, dealt indices 5/7/4, position 5 fused with position 4.
@@ -469,10 +479,6 @@ provenance.
 <section class="hero" id="topo-hero">
   <svg class="hero-mono-stage" viewBox="0 0 1000 635" aria-hidden="true"><use href="#gg"></use></svg>
   <div class="wrap">
-    <div class="hero-top">
-      <span class="mono-tag rv">Gamenna — Dossiê 2026</span>
-      <span class="mono-tag rv">Indaiatuba, SP</span>
-    </div>
     <h1 class="rv">Sua marca merece ser <em>lembrada</em>. E precisa vender hoje.</h1>
     <div class="hero-foot">
       <div>
@@ -484,6 +490,7 @@ provenance.
       </div>
       <span class="stamp rv"><span class="ring"></span>Estratégia &amp; Comunicação</span>
     </div>
+    <div class="proof-caption rv"><span>Gamenna — Dossiê 2026</span><span>Indaiatuba, SP</span></div>
     <div class="proof rv">
       <div><span class="n">01</span><strong>Conta no seu nome</strong><span>As contas de anúncio e os perfis são seus, sempre.</span></div>
       <div><span class="n">02</span><strong>Custo por lead na mesa</strong><span>A conversa é sobre quanto custa cada cliente que chega.</span></div>
@@ -724,7 +731,6 @@ provenance.
   <svg class="cta-mono" viewBox="0 0 1000 635" aria-hidden="true"><use href="#gg"></use></svg>
   <div class="wrap">
     <div class="cta-top">
-      <span class="mono-tag rv">Fim do dossiê</span>
       <span class="stamp rv"><span class="ring"></span>Vamos conversar</span>
     </div>
     <h2 class="rv">Conte o que a sua empresa precisa</h2>
@@ -733,6 +739,7 @@ provenance.
       <a class="btn btn-solid" href="https://wa.me/551989102152?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20uma%20proposta." target="_blank" rel="noopener">Chamar no WhatsApp</a>
       <a class="btn btn-ghost" href="mailto:contato@gamenna.co">contato@gamenna.co</a>
     </div>
+    <p class="cta-colofao rv">Fim do dossiê</p>
   </div>
 </section>
 
@@ -814,24 +821,30 @@ provenance.
     a.addEventListener('click',function(){ b.setAttribute('aria-expanded','false'); m.classList.remove('open'); });
   });
 
-  // ---- peças de estúdio: campos texturizados abstratos, na paleta, sem fotos ----
+  // ---- peças de estúdio: blocos de cor com corte reto, na paleta, sem fotos nem halos ----
   (function(){
     var mono=document.querySelector('#gg path').getAttribute('d');
-    var recipes=[
-      'radial-gradient(120% 140% at 15% 0%, rgba(145,178,221,.5), transparent 60%), linear-gradient(160deg, #571a1e, #2a1210)',
-      'radial-gradient(100% 120% at 100% 100%, rgba(145,178,221,.35), transparent 55%), linear-gradient(200deg, #4a1519, #1e0b07)',
-      'conic-gradient(from 210deg at 30% 30%, #571a1e, #91b2dd 35%, #2a1210 70%, #571a1e)',
-      'radial-gradient(90% 110% at 0% 100%, rgba(253,246,238,.14), transparent 50%), linear-gradient(140deg, #2a1210, #571a1e)',
-      'radial-gradient(140% 100% at 100% 0%, rgba(145,178,221,.4), transparent 60%), linear-gradient(210deg, #6e2529, #1e0b07)',
-      'radial-gradient(100% 100% at 50% 100%, rgba(145,178,221,.3), transparent 55%), linear-gradient(170deg, #571a1e, #150705)'
+    var hairline = 'repeating-linear-gradient(90deg, rgba(253,246,238,.05) 0px, rgba(253,246,238,.05) 1px, transparent 1px, transparent 15px)';
+    var edge = 'linear-gradient(135deg, transparent 0%, transparent 93%, #91b2dd 93%, #91b2dd 100%)';
+    var blocks=[
+      'linear-gradient(133deg, #571a1e 0%, #571a1e 54%, #2a1210 54%, #2a1210 100%)',
+      'linear-gradient(58deg, #150705 0%, #150705 42%, #4a1519 42%, #4a1519 100%)',
+      'conic-gradient(from 210deg at 32% 30%, #6e2529 0deg 130deg, #2a1210 130deg 260deg, #571a1e 260deg 360deg)',
+      'linear-gradient(-40deg, #2a1210 0%, #2a1210 48%, #571a1e 48%, #571a1e 100%)',
+      'linear-gradient(160deg, #6e2529 0%, #6e2529 36%, #1e0b07 36%, #1e0b07 100%)',
+      'conic-gradient(from 20deg at 50% 100%, #150705 0deg 150deg, #571a1e 150deg 360deg)'
     ];
     document.querySelectorAll('.tile .field').forEach(function(el,i){
-      el.style.backgroundImage = recipes[i % recipes.length];
       var svg = "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 635'><path fill='%23fdf6ee' fill-opacity='0.06' fill-rule='evenodd' d='"+mono+"'/></svg>";
-      el.style.backgroundImage += ", url(\"data:image/svg+xml,"+svg+"\")";
-      el.style.backgroundSize = 'cover, 340px auto';
-      el.style.backgroundPosition = 'center, ' + (20 + i*15) + '% ' + (30 + i*10) + '%';
-      el.style.backgroundRepeat = 'no-repeat, no-repeat';
+      el.style.backgroundImage = [
+        'url("data:image/svg+xml,'+svg+'")',
+        hairline,
+        edge,
+        blocks[i % blocks.length]
+      ].join(', ');
+      el.style.backgroundSize = '340px auto, auto, auto, auto';
+      el.style.backgroundPosition = (20 + i*15) + '% ' + (30 + i*10) + '%, left top, left top, left top';
+      el.style.backgroundRepeat = 'no-repeat, no-repeat, no-repeat, no-repeat';
     });
   })();
 
