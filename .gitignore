@@ -1,0 +1,7 @@
+# Impeccable — local/ephemeral build & review state, not project source
+.impeccable/config.local.json
+.impeccable/review/
+.impeccable/hook.cache.json
+
+# Graphify — generated knowledge-graph output
+graphify-out/

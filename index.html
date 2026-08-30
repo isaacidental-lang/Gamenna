@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gamenna | Agência de Marketing e Comunicação em Indaiatuba SP</title>
+<meta name="description" content="Agência de marketing digital em Indaiatuba: tráfego pago, conteúdo, criativos, sites e identidade visual. Marca forte e cliente chegando todo mês.">
+<meta name="theme-color" content="#1e0b07">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Gamenna">
+<meta property="og:title" content="Gamenna | Estratégia &amp; Comunicação">
+<meta property="og:description" content="Agência de marketing digital em Indaiatuba: tráfego pago, conteúdo, criativos, sites e identidade visual.">
+<meta property="og:url" content="https://gamenna.co/">
+<link rel="canonical" href="https://gamenna.co/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23571a1e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Pinyon+Script&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================================
+   GAMENNA — dossiê / índice de estúdio
+   Vinho #571a1e · Cacau #1e0b07 · Azul aço #91b2dd · Creme #fdf6ee
+   Cormorant Garamond (títulos) · Symphony/Pinyon Script (assinatura) · Helvetica (texto) · IBM Plex Mono (dados/ledger)
+   Para a Symphony de verdade, coloque os arquivos em /fontes/ e o @font-face abaixo assume.
+   ========================================================================== */
+
+@font-face{
+  font-family:'Symphony';
+  src:url('fontes/Symphony.woff2') format('woff2'),
+      url('fontes/Symphony.woff') format('woff'),
+      url('fontes/Symphony.otf') format('opentype');
+  font-display:swap;
+}
+
+:root{
+  --vinho:#571a1e;
+  --vinho-luz:#6e2529;
+  --vinho-fundo:#4a1519;
+  --cacau:#1e0b07;
+  --cacau-2:#150705;
+  --azul:#91b2dd;
+  --azul-fundo:rgba(145,178,221,.1);
+  --creme:#fdf6ee;
+  --creme-78:rgba(253,246,238,.78);
+  --creme-52:rgba(253,246,238,.52);
+  --creme-30:rgba(253,246,238,.3);
+  --linha:rgba(253,246,238,.14);
+  --linha-forte:rgba(253,246,238,.24);
+  --linha-escura:rgba(87,26,30,.18);
+
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --script:'Symphony','Pinyon Script',cursive;
+  --sans:'Helvetica Neue',Helvetica,Arial,sans-serif;
+  --mono:'IBM Plex Mono','SFMono-Regular',Consolas,monospace;
+
+  --max:1360px;
+  --pad:clamp(22px,5.2vw,64px);
+  --sec:clamp(88px,11vw,148px);
+  --rail-w:64px;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--cacau);
+  color:var(--creme);
+  font-family:var(--sans);
+  font-size:16.5px;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.005em}
+p{margin:0}
+::selection{background:var(--azul);color:var(--vinho)}
+:focus-visible{outline:2px solid var(--azul);outline-offset:3px;border-radius:2px}
+
+.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad);position:relative;z-index:2}
+@media (min-width:981px){ .wrap{padding-left:calc(var(--pad) + var(--rail-w));} }
+section[id]{scroll-margin-top:64px}
+.sec{padding-top:var(--sec);padding-bottom:var(--sec);position:relative}
+
+/* ---------- assinatura / carimbo ---------- */
+.stamp{
+  display:inline-flex;align-items:center;gap:.6rem;
+  font-family:var(--script);color:var(--azul);
+  font-size:clamp(1.7rem,3vw,2.35rem);line-height:1;font-weight:400;
+  transform:rotate(-3deg);
+}
+.stamp .ring{width:7px;height:7px;border-radius:50%;background:var(--azul);opacity:.7;transform:rotate(3deg)}
+
+/* ---------- folio (numeral gigante + título de seção) ---------- */
+.folio{display:flex;align-items:flex-end;gap:clamp(1rem,3vw,2.2rem);margin-bottom:.4rem}
+.folio .num{
+  font-family:var(--serif);font-style:italic;font-weight:300;
+  font-size:clamp(4rem,9vw,8rem);line-height:.78;color:transparent;
+  -webkit-text-stroke:1px var(--linha-forte);flex:none;
+  transform:translateY(.08em);
+}
+.dark-on-creme .folio .num{-webkit-text-stroke-color:var(--linha-escura)}
+.h2{font-size:clamp(2.1rem,4.6vw,3.7rem);line-height:1.06;font-weight:400}
+.lede{color:var(--creme-78);max-width:62ch;margin-top:1.3rem;font-size:1.05rem}
+.mono-tag{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;color:var(--azul);text-transform:uppercase}
+
+/* ---------- monograma ---------- */
+.mono{display:block;fill:currentColor}
+.mono-sm{width:34px;height:auto;color:var(--creme)}
+
+/* ---------- botões ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  font-family:var(--sans);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  padding:1rem 1.8rem;border:1px solid var(--azul);color:var(--azul);
+  background:transparent;cursor:pointer;transition:background .3s,color .3s,border-color .3s,transform .3s;
+  border-radius:1px;line-height:1;
+}
+.btn:hover{background:var(--azul);color:var(--vinho);transform:translateY(-2px)}
+.btn-solid{background:var(--creme);border-color:var(--creme);color:var(--vinho)}
+.btn-solid:hover{background:var(--azul);border-color:var(--azul);color:var(--vinho)}
+.btn-ghost{border-color:var(--linha-forte);color:var(--creme-78)}
+.btn-ghost:hover{border-color:var(--creme);background:transparent;color:var(--creme)}
+.btn-sm{padding:.72rem 1.3rem;font-size:.7rem}
+
+/* ---------- header ---------- */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:60;height:76px;display:flex;align-items:center;
+  background:linear-gradient(rgba(21,7,5,.65),transparent);
+  transition:background .4s ease;
+}
+header.solid{background:rgba(21,7,5,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--linha)}
+.nav{display:flex;align-items:center;width:100%}
+.brand{display:flex;align-items:center;gap:.75rem;flex:none}
+.brand .word{
+  font-family:var(--serif);font-size:1.05rem;letter-spacing:.36em;
+  text-transform:uppercase;padding-left:.2em;color:var(--creme);
+}
+.nav-actions{display:flex;gap:.9rem;margin-left:auto;align-items:center}
+.burger{display:none;background:none;border:0;padding:.6rem;cursor:pointer}
+.burger span{display:block;width:22px;height:1.5px;background:var(--creme);margin:5px 0;transition:transform .3s,opacity .3s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+.nav-links{
+  position:fixed;inset:76px 0 auto;flex-direction:column;gap:0;align-items:stretch;display:flex;
+  background:rgba(21,7,5,.98);backdrop-filter:blur(16px);border-bottom:1px solid var(--linha);
+  padding:.4rem var(--pad) 2rem;transform:translateY(-130%);transition:transform .45s cubic-bezier(.22,1,.36,1);
+}
+.nav-links.open{transform:translateY(0)}
+.nav-links a{padding:1.05rem 0;font-size:1rem;font-family:var(--serif);border-bottom:1px solid var(--linha);color:var(--creme-78);display:flex;gap:.9rem;align-items:baseline}
+.nav-links a .n{font-family:var(--mono);font-size:.72rem;color:var(--azul)}
+.nav-links a:hover{color:var(--creme)}
+@media (max-width:980px){ .burger{display:block} }
+
+/* ---------- índice / rail (dossiê) ---------- */
+.rail{
+  position:fixed;left:14px;top:50%;transform:translateY(-50%);z-index:55;
+  display:flex;flex-direction:column;align-items:center;gap:0;
+}
+.rail::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--linha);transform:translateX(-50%)}
+.rail a{
+  position:relative;width:36px;height:36px;display:flex;align-items:center;justify-content:center;
+  font-family:var(--mono);font-size:.72rem;color:var(--creme-30);transition:color .3s;
+}
+.rail a::before{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:currentColor;left:50%;top:50%;transform:translate(-50%,-50%) scale(.5);opacity:.5;transition:transform .3s,opacity .3s}
+.rail a span{position:absolute;left:130%;top:50%;transform:translateY(-50%) translateX(-6px);white-space:nowrap;
+  font-family:var(--sans);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--creme-78);
+  background:var(--cacau-2);border:1px solid var(--linha);padding:.4rem .7rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+.rail a:hover span{opacity:1;transform:translateY(-50%) translateX(0)}
+.rail a.active{color:var(--azul)}
+.rail a.active::before{transform:translate(-50%,-50%) scale(1);opacity:1;box-shadow:0 0 0 4px var(--azul-fundo)}
+@media (max-width:980px){ .rail{display:none} }
+
+/* ---------- padrão de ruído ---------- */
+.grain{position:absolute;inset:0;opacity:.5;mix-blend-mode:overlay;pointer-events:none}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;min-height:100svh;display:flex;align-items:center;
+  padding-top:96px;padding-bottom:64px;overflow:hidden;
+  background:var(--cacau);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:0;
+  background:linear-gradient(180deg, var(--cacau) 0%, var(--cacau-2) 100%);
+}
+.hero::after{
+  content:"";position:absolute;z-index:0;
+  top:0;right:0;width:min(52vw,680px);height:72%;
+  background:var(--vinho-fundo);
+  clip-path:polygon(28% 0,100% 0,100% 100%,0 100%);
+}
+.hero-mono-stage{position:absolute;z-index:1;right:-8%;top:-6%;width:min(64vw,760px);color:var(--creme);opacity:.05;pointer-events:none;will-change:transform,opacity}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;flex-wrap:wrap}
+.hero-top .mono-tag{opacity:.7}
+.hero h1{
+  font-size:clamp(2.6rem,6.6vw,6rem);
+  line-height:1.02;max-width:15ch;margin-top:1.1rem;font-weight:300;
+}
+.hero h1 em{font-style:italic;color:var(--azul);font-weight:300}
+.hero-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-top:clamp(1.8rem,4vw,2.6rem)}
+.hero p.lede{font-size:clamp(1rem,1.4vw,1.1rem);max-width:46ch;margin-top:0}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.8rem}
+.proof{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  margin-top:clamp(3rem,6vw,4.6rem);border-top:1px solid var(--linha);
+}
+.proof div{padding:1.6rem 1.8rem 0 0;position:relative}
+.proof div+div{border-left:1px solid var(--linha);padding-left:1.8rem}
+.proof .n{font-family:var(--mono);font-size:.72rem;color:var(--azul);display:block;margin-bottom:.6rem}
+.proof strong{display:block;font-family:var(--serif);font-size:1.36rem;font-weight:500;color:var(--creme)}
+.proof span{display:block;font-size:.87rem;color:var(--creme-52);margin-top:.35rem;line-height:1.55}
+.scroll-cue{writing-mode:vertical-rl;font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;color:var(--creme-30);text-transform:uppercase;display:flex;align-items:center;gap:.6rem}
+.scroll-cue::after{content:"";width:1px;height:34px;background:var(--linha-forte)}
+
+/* ---------- diagnóstico (ledger rows) ---------- */
+.diagnostico{background:var(--cacau)}
+.ledger{margin-top:3.2rem;border-top:1px solid var(--linha)}
+.ledger-row{
+  display:grid;grid-template-columns:120px 1fr 1.35fr;gap:clamp(1.2rem,3vw,2.6rem);
+  padding:2.3rem 0;border-bottom:1px solid var(--linha);align-items:start;
+}
+.ledger-row .rn{font-family:var(--serif);font-style:italic;font-size:1.9rem;color:var(--azul);line-height:1}
+.ledger-row h3{font-size:1.62rem;color:var(--creme)}
+.ledger-row p{color:var(--creme-52);font-size:.96rem;max-width:58ch}
+@media (max-width:760px){ .ledger-row{grid-template-columns:1fr;gap:.7rem} }
+
+/* ---------- serviços — índice de estúdio (peças assimétricas) ---------- */
+.servicos{background:var(--cacau-2);position:relative}
+.tiles{
+  display:grid;grid-template-columns:repeat(12,1fr);gap:2px;background:var(--linha);
+  border:1px solid var(--linha);margin-top:3.4rem;
+}
+.tile{
+  position:relative;grid-column:span 6;min-height:280px;padding:2.2rem;
+  display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;
+  background:var(--vinho);isolation:isolate;
+}
+.tile:nth-child(1){grid-column:span 7}
+.tile:nth-child(2){grid-column:span 5}
+.tile:nth-child(3){grid-column:span 5}
+.tile:nth-child(4){grid-column:span 7}
+.tile:nth-child(5){grid-column:span 8}
+.tile:nth-child(6){grid-column:span 4}
+.tile .field{position:absolute;inset:0;z-index:0;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.tile:hover .field{transform:scale(1.06)}
+.tile::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(30,11,7,0) 30%,rgba(20,8,6,.86) 100%)}
+.tile-in{position:relative;z-index:2}
+.tile .mono-tag{color:var(--azul);opacity:.85}
+.tile h3{font-size:clamp(1.5rem,2.2vw,1.9rem);margin-top:.6rem;color:var(--creme);max-width:20ch}
+.tile .reveal{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.22,1,.36,1);max-width:42ch}
+.tile:hover .reveal, .tile:focus-within .reveal{grid-template-rows:1fr}
+.tile .reveal p{overflow:hidden;opacity:0;transition:opacity .35s ease;font-size:.92rem;color:var(--creme-78);padding-top:.7rem}
+.tile:hover .reveal p, .tile:focus-within .reveal p{opacity:1;transition-delay:.1s}
+.tile ul{list-style:none;padding:0;margin:1rem 0 0;display:flex;flex-wrap:wrap;gap:.4rem}
+.tile li{font-family:var(--mono);font-size:.66rem;letter-spacing:.02em;color:var(--creme-52);border:1px solid var(--linha-forte);padding:.3rem .55rem}
+@media (max-width:760px){
+  .tile,.tile:nth-child(n){grid-column:span 12 !important;min-height:0}
+  .tile .reveal{grid-template-rows:1fr}
+  .tile .reveal p{opacity:1}
+}
+
+/* ---------- investimento (ledger de planos) ---------- */
+.planos{background:var(--creme);color:var(--vinho)}
+.planos .folio .num{-webkit-text-stroke-color:var(--linha-escura)}
+.planos .h2{color:var(--vinho)}
+.planos .lede{color:rgba(87,26,30,.68)}
+.invest{margin-top:3.4rem;border-top:1px solid var(--linha-escura)}
+.invest-row{
+  display:grid;grid-template-columns:90px 1.1fr 1.6fr auto;gap:clamp(1rem,3vw,2.2rem);
+  align-items:center;padding:1.9rem 0;border-bottom:1px solid var(--linha-escura);
+  transition:background .3s;
+}
+.invest-row:hover{background:rgba(87,26,30,.04)}
+.invest-row .rn{font-family:var(--mono);font-size:.8rem;color:rgba(87,26,30,.45)}
+.invest-row h3{font-size:1.55rem}
+.invest-row p{font-size:.92rem;color:rgba(87,26,30,.68)}
+.invest-row .valor{font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;color:var(--vinho);white-space:nowrap;text-align:right}
+.invest-row.destaque{background:var(--vinho);color:var(--creme);margin:0 calc(-1 * var(--pad));padding-left:var(--pad);padding-right:var(--pad);border-bottom-color:var(--linha)}
+.invest-row.destaque .rn{color:var(--azul)}
+.invest-row.destaque p{color:var(--creme-78)}
+.invest-row.destaque .valor{color:var(--azul)}
+.invest-row.destaque:hover{background:var(--vinho-luz)}
+.invest-row.destaque h3{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+.invest-row.destaque .selo{font-family:var(--mono);font-size:.6rem;letter-spacing:.05em;text-transform:uppercase;
+  color:var(--vinho);background:var(--azul);padding:.3rem .55rem;border-radius:1px;line-height:1}
+.planos-nota{margin-top:2.4rem;font-size:.92rem;color:rgba(87,26,30,.6);max-width:64ch}
+.planos-nota a{color:var(--vinho);border-bottom:1px solid rgba(87,26,30,.35)}
+@media (max-width:760px){
+  .invest-row{grid-template-columns:1fr;gap:.5rem;text-align:left}
+  .invest-row .valor{text-align:left}
+  .invest-row.destaque{margin:0 calc(-1 * var(--pad))}
+}
+
+/* ---------- processo ---------- */
+.processo{background:var(--cacau-2)}
+.passos{margin-top:3.4rem;border-top:1px solid var(--linha)}
+.passo{
+  display:grid;grid-template-columns:96px 1fr 1.2fr;gap:clamp(1rem,3vw,2.4rem);
+  padding:2.2rem 0;border-bottom:1px solid var(--linha);align-items:baseline;position:relative;
+}
+.passo .idx{font-family:var(--mono);font-size:.85rem;color:var(--azul)}
+.passo h3{font-size:1.58rem}
+.passo p{color:var(--creme-52);font-size:.95rem}
+@media (max-width:760px){ .passo{grid-template-columns:1fr;gap:.5rem} }
+
+/* ---------- agência ---------- */
+.agencia{background:var(--cacau);position:relative}
+.ag-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(2.6rem,6vw,5.5rem);align-items:start}
+.ag-texto p+p{margin-top:1.15rem}
+.ag-texto p{color:var(--creme-78)}
+.valores{margin-top:2.4rem;border-top:1px solid var(--linha)}
+.valor-row{display:grid;grid-template-columns:2.4rem 1fr;gap:1.2rem;padding:1.5rem 0;border-bottom:1px solid var(--linha)}
+.valor-row .rn{font-family:var(--mono);font-size:.78rem;color:var(--azul)}
+.valor-row h3{font-size:1.18rem;margin-bottom:.4rem;font-family:var(--serif)}
+.valor-row p{font-size:.9rem;color:var(--creme-52)}
+@media (max-width:1000px){ .ag-grid{grid-template-columns:1fr} }
+
+/* ---------- faq ---------- */
+.faq{background:var(--cacau-2)}
+.faq-list{margin-top:3rem;border-top:1px solid var(--linha)}
+details{border-bottom:1px solid var(--linha)}
+summary{
+  list-style:none;cursor:pointer;padding:1.6rem 3.2rem 1.6rem 0;position:relative;
+  display:flex;align-items:baseline;gap:1rem;
+  font-family:var(--serif);font-size:1.3rem;color:var(--creme);transition:color .25s;
+}
+summary .rn{font-family:var(--mono);font-size:.7rem;color:var(--azul);flex:none}
+summary::-webkit-details-marker{display:none}
+summary:hover{color:var(--azul)}
+summary::after{
+  content:"";position:absolute;right:.4rem;top:1.9rem;width:10px;height:10px;
+  border-right:1px solid var(--azul);border-bottom:1px solid var(--azul);
+  transform:translateY(-50%) rotate(45deg);transition:transform .3s ease;
+}
+details[open] summary::after{transform:translateY(-50%) rotate(-135deg)}
+details .resp{padding:0 3.2rem 1.8rem 2.6rem;color:var(--creme-52);font-size:.97rem;max-width:70ch}
+
+/* ---------- cta ---------- */
+.cta{background:var(--vinho);text-align:left;position:relative;overflow:hidden}
+.cta::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(70% 90% at 85% 15%, rgba(145,178,221,.16), transparent 65%);
+}
+.cta .wrap{position:relative;z-index:2}
+.cta-top{display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;flex-wrap:wrap}
+.cta h2{font-size:clamp(2.3rem,5.6vw,4.2rem);line-height:1.06;max-width:16ch;font-weight:300;margin-top:1rem}
+.cta .lede{margin-top:1.4rem;max-width:52ch}
+.cta-acoes{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:2.4rem}
+.cta-mono{position:absolute;right:-6%;bottom:-30%;width:min(60vw,560px);color:var(--creme);opacity:.05;pointer-events:none}
+
+/* ---------- footer ---------- */
+footer{background:var(--cacau);padding-top:clamp(60px,7vw,88px);padding-bottom:34px;border-top:1px solid var(--linha)}
+.foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:clamp(2rem,4vw,3rem)}
+.foot-desc{color:var(--creme-52);font-size:.92rem;margin-top:1.2rem;max-width:38ch}
+.foot h4{font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--azul);margin:0 0 1.1rem;font-weight:400}
+.foot ul{list-style:none;margin:0;padding:0}
+.foot li{margin-bottom:.6rem}
+.foot a,.foot p{font-size:.9rem;color:var(--creme-52);transition:color .25s}
+.foot a:hover{color:var(--creme)}
+.legal{margin-top:clamp(2.6rem,5vw,3.6rem);padding-top:1.6rem;border-top:1px solid var(--linha);
+  display:flex;justify-content:space-between;gap:1.2rem;flex-wrap:wrap;
+  font-family:var(--mono);font-size:.72rem;color:rgba(253,246,238,.32)}
+@media (max-width:1000px){ .foot-top{grid-template-columns:1fr 1fr} }
+@media (max-width:680px){ .foot-top{grid-template-columns:1fr} }
+
+/* ---------- whatsapp flutuante ---------- */
+.zap{
+  position:fixed;right:20px;bottom:20px;z-index:70;width:54px;height:54px;border-radius:50%;
+  background:var(--vinho);border:1px solid var(--azul);color:var(--azul);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 10px 30px rgba(0,0,0,.4);transition:transform .3s,background .3s,color .3s;
+}
+.zap:hover{transform:translateY(-3px);background:var(--azul);color:var(--vinho)}
+.zap svg{width:26px;height:26px}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(26px)}
+
+/* ---------- responsivo geral ---------- */
+@media (max-width:680px){
+  .proof{grid-template-columns:1fr;border-top:0}
+  .proof div{padding:1.3rem 0 0;border-top:1px solid var(--linha)}
+  .proof div+div{border-left:0;padding-left:0}
+  .hero-mono-stage{right:-30%;width:130vw;opacity:.045}
+  .legal{flex-direction:column;gap:.5rem}
+  .scroll-cue{display:none}
+  summary{padding-right:2.4rem}
+  details .resp{padding-left:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1!important;transform:none!important}
+}
+</style>
+</head>
+<body>
+<!--
+THESIS: Gamenna reads as a dossiê de investimento a client would actually be
+handed, indexed and ledgered like a real proposal, refusing the same-size
+icon+heading+text card grid the category defaults to.
+OWN-WORLD: vinho/cacau ground, azul-aço accent, creme paper (pinned); Cormorant
+Garamond display + Symphony/Pinyon Script signature-stamp + Helvetica body
+(pinned) + IBM Plex Mono for every ledger figure and index numeral; a fixed
+roman-numeral rail tracks scroll position; hairline ledger rows replace
+pricing/value/problem cards; services render as an asymmetric "peça" tile
+index, abstract in-palette fields standing in until real casework arrives.
+STORY: a visitor tired of templated agency sites reads Gamenna as a serious,
+self-documenting operator; moves through a numbered dossier that treats its
+own pricing and proof like a real ledger, not a SaaS pricing page, and leaves
+convinced enough to open WhatsApp.
+FIRST VIEWPORT: cacau ground, the GG monogram cropped huge top-right at 5%
+opacity as texture; a three-line Cormorant headline at 6rem cap with one
+italic azul word; a rotated script signature-stamp beside the CTA pair; a
+hairline proof ledger of three columns with mono index labels closes the view.
+FORM: fusion of the dealt "Dossiê de Investimento" (lead) and "Índice de
+Estúdio" surface structures, at the user's explicit request; seed key
+88f7acce, dealt indices 5/7/4, position 5 fused with position 4.
+FINISH: unreviewed and undocumented is unfinished; this build ends with the
+finish review, the verdict, DESIGN.md, and every shipping raster carrying its
+provenance.
+-->
+
+<!-- monograma reutilizável -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="gg" viewBox="0 0 1000 635"><path fill="currentColor" fill-rule="evenodd" d="M192.1 631C191.6 630.4 190.3 630.2 186.5 630.2C183.3 630.2 181 630 179.8 629.5C178.8 629.1 177.4 628.7 176.6 628.7C173.6 628.7 173.7 628.8 173.7 610C173.7 595.1 173.8 592.8 174.4 592.1C175.5 591 185.3 591 187.1 592.1C188.2 592.7 192.6 592.8 213.3 592.8C234 592.8 238.5 592.7 239.5 592.1C240.3 591.6 242.4 591.3 245.5 591.3C248.6 591.3 250.7 591 251.5 590.6C252.2 590.2 254.2 589.8 256 589.8C257.8 589.8 259.8 589.5 260.5 589.1C261.2 588.7 262.5 588.3 263.5 588.3C264.4 588.3 265.8 588 266.5 587.6C267.2 587.2 268.8 586.8 270.2 586.8C271.6 586.8 273.3 586.5 274 586.1C274.6 585.7 275.9 585.4 276.9 585.3C277.8 585.3 279 585.1 279.6 584.8C280.2 584.4 281.3 584 282.2 583.8C284.3 583.3 286.7 582.4 290.4 580.8C293.9 579.3 296.3 578.5 298.7 577.8C299.5 577.6 300.9 577.2 301.9 576.8C304.7 575.9 332.3 562.2 333 561.5C333.3 561.1 334.9 560.1 336.5 559.3C338.2 558.4 340.2 557.3 340.9 556.7C341.6 556.1 342.8 555.2 343.6 554.8C344.4 554.3 346.1 553.2 347.3 552.4C348.5 551.6 350.2 550.5 351 550C351.8 549.5 353.9 547.9 355.6 546.3C357.3 544.7 359 543.4 359.3 543.4C359.6 543.4 361.3 542.1 363 540.4C364.8 538.8 366.5 537.4 366.9 537.4C367.7 537.4 388.1 517 389.1 515.2C389.5 514.4 391.1 512.4 392.5 510.9C394 509.3 395.2 507.8 395.2 507.5C395.2 507.2 396.5 505.5 398.1 503.8C399.7 502.1 401.3 500 401.8 499.2C402.3 498.4 403.3 496.8 404.1 495.7C404.8 494.6 405.9 492.9 406.5 492C407.1 491 408.1 489.6 408.7 488.8C409.2 487.9 410.3 486.5 410.9 485.5C411.6 484.6 412.9 482.3 413.9 480.5C414.9 478.6 415.9 477 416.2 476.8C416.9 476.4 426.6 456.8 426.6 455.8C426.6 455.4 427.7 453.1 428.9 450.6C430.1 448.1 431.1 445.8 431.1 445.4C431.1 444.9 431.7 443.4 432.5 442C433.2 440.5 434 438.7 434.2 437.9C434.7 435.7 435.6 433.3 437.1 429.6C439.1 425 439.7 423.2 440.1 420.7C440.3 419.4 440.8 417.6 441.1 416.7C441.5 415.7 442 414.1 442.4 413.2C442.7 412.2 443.3 410.6 443.6 409.7C443.9 408.7 444.4 406.9 444.6 405.7C444.7 404.5 445.1 403.1 445.4 402.7C445.6 402.3 446 400.9 446.2 399.7C446.5 397.5 447.1 395.5 448.4 392.3C448.8 391.4 449.1 390 449.1 389.1C449.1 388.2 449.5 386.9 449.9 386.2C450.2 385.5 450.6 383.9 450.6 382.5C450.6 381.1 451 379.4 451.3 378.7C451.7 378.1 452.1 376.4 452.1 375C452.1 373.6 452.5 371.9 452.8 371.3C453.2 370.6 453.6 369.2 453.6 368.3C453.6 367.3 453.9 366 454.3 365.3C454.7 364.6 455.1 362.9 455.1 361.5C455.1 360.2 455.4 358.5 455.8 357.8C456.2 357.1 456.6 355.4 456.6 354C456.6 352.7 456.9 351 457.3 350.3C457.7 349.6 458.1 347.6 458.1 345.8C458.1 344 458.4 342 458.8 341.3C459.2 340.6 459.6 338.9 459.6 337.6C459.6 336.2 459.9 334.5 460.3 333.8C460.7 333.1 461.1 331.2 461.1 329.3C461.1 327.5 461.4 325.6 461.8 324.9C462.2 324.1 462.6 322.2 462.6 320.4C462.6 318.5 462.9 316.6 463.3 315.9C463.8 315.1 464 313.1 464.1 310.6C464.1 308.1 464.4 306.2 464.8 305.4C465.2 304.7 465.5 302.7 465.6 300.9C465.6 299.1 465.9 297.1 466.3 296.4C466.7 295.7 467 293.7 467.1 291.9C467.1 290.1 467.4 288.1 467.8 287.4C468.2 286.7 468.5 285.1 468.6 283.7C468.6 282.3 468.9 280.6 469.3 279.9C469.7 279.2 470 277.3 470.1 275.4C470.1 273.6 470.4 271.7 470.8 271C471.2 270.3 471.5 268.3 471.6 266.5C471.6 264.6 471.9 262.7 472.3 262C472.7 261.3 473 259.6 473.1 258.2C473.1 256.9 473.4 255.2 473.8 254.5C474.2 253.8 474.5 251.8 474.6 250C474.6 248.2 474.9 246.2 475.3 245.5C475.7 244.8 476 243.1 476 241.8C476.1 240.4 476.4 238.7 476.8 238C477.2 237.3 477.5 235.7 477.5 234.3C477.6 232.9 477.9 231.2 478.3 230.5C478.7 229.9 479 228.5 479 227.5C479.1 226.6 479.4 225.2 479.8 224.6C480.2 223.9 480.5 222.2 480.5 220.8C480.6 219.4 480.9 217.8 481.3 217.1C481.7 216.4 482 215 482 214.1C482.1 213.1 482.4 211.8 482.8 211.1C483.2 210.4 483.5 209.1 483.5 208.2C483.5 207.3 483.8 205.9 484.2 205C485.5 201.8 486.1 199.8 486.5 197.6C486.7 196.4 487.1 194.9 487.4 194.3C487.8 193.7 488 192.5 488 191.6C488 190.8 488.3 189.6 488.6 189C488.9 188.4 489.3 187.2 489.6 186.4C489.8 185.6 490.2 184.1 490.5 183.1C490.9 182.2 491.4 180.6 491.8 179.6C492.1 178.7 492.6 177.1 493 176.1C493.3 175.2 493.8 173.7 494 172.9C494.7 170.6 495.5 168.2 497 164.7C498.6 161 499.4 158.6 500 156.4C500.5 154.5 511.3 132.9 512 132.5C512.3 132.3 513.2 130.8 514 129.1C514.9 127.4 515.9 125.6 516.4 125.1C517.1 124.2 518 122.9 520.2 119.3C520.8 118.4 522.2 116.5 523.3 115.2C524.5 113.8 525.4 112.5 525.4 112.3C525.4 112 526.5 110.7 527.7 109.3C528.9 107.9 529.9 106.5 529.9 106.2C529.9 105.9 531.5 104.1 533.4 102.1C535.3 100.2 537.2 97.9 537.6 97.1C538.5 95.2 557.4 76.3 558.3 76.3C558.7 76.3 561.1 74.3 563.6 71.9C566.2 69.4 568.5 67.4 568.8 67.4C569.1 67.4 570.5 66.4 571.9 65.1C573.2 63.9 574.6 62.9 574.9 62.9C575.1 62.9 576.4 61.9 577.8 60.8C579.1 59.6 580.8 58.2 581.6 57.8C582.4 57.3 584 56.3 585.1 55.5C586.2 54.8 587.9 53.7 588.9 53.1C589.8 52.5 591.2 51.5 592.1 50.9C592.9 50.3 594.3 49.3 595.3 48.7C596.3 48 598.6 46.7 600.4 45.7C602.2 44.7 603.9 43.7 604 43.4C604.5 42.7 630 29.9 631 29.9C631.4 29.9 633.6 29 635.9 27.9C638.1 26.7 640.6 25.6 641.5 25.4C643.6 24.9 646 24 649.7 22.5C654.3 20.5 656.1 19.9 658.7 19.5C659.9 19.2 661.7 18.8 662.7 18.4C663.6 18.1 665.2 17.5 666.2 17.2C667.1 16.9 668.7 16.3 669.7 16C670.6 15.6 672.4 15.2 673.7 15C675.9 14.6 678 13.9 681 12.7C681.9 12.3 683.7 12 685 12C686.3 11.9 687.9 11.6 688.6 11.2C689.3 10.8 690.7 10.5 691.6 10.5C692.6 10.5 693.9 10.1 694.6 9.7C695.3 9.3 697.3 9 699.1 9C700.9 9 702.9 8.6 703.6 8.2C704.3 7.8 706.3 7.5 708.1 7.5C709.9 7.5 711.9 7.1 712.6 6.7C713.4 6.3 715.4 6 718.4 6C721.3 6 723.6 5.7 724.7 5.2C725.9 4.7 728.2 4.5 731.5 4.5C735.2 4.5 736.6 4.3 737 3.7C737.6 3.1 741.7 3 768.7 3C795.7 3 799.9 3.1 800.4 3.7C800.9 4.3 802.2 4.5 806 4.5C809.2 4.5 811.5 4.7 812.7 5.2C813.8 5.7 816.2 6 819 6C822.1 6 824 6.3 824.9 6.7C825.6 7.2 827.6 7.5 830.1 7.5C832.6 7.5 834.6 7.8 835.3 8.2C836 8.6 837.7 9 839.1 9C840.4 9 842.1 9.3 842.8 9.7C843.5 10.1 845.2 10.5 846.6 10.5C847.9 10.5 849.6 10.8 850.3 11.2C851 11.6 852.3 12 853.3 12C854.3 12 855.6 12.3 856.3 12.7C857 13.1 858.6 13.4 859.9 13.5C861.2 13.5 863 13.8 863.9 14.2C867 15.4 869 16.1 871.3 16.5C873.5 16.9 875.6 17.5 878.6 18.8C879.5 19.2 881 19.5 881.8 19.5C882.6 19.5 883.8 19.7 884.4 20C885 20.4 886.1 20.8 887 21C889.1 21.5 891.5 22.4 895.2 24C898.9 25.5 901.3 26.4 903.4 26.9C904.3 27.1 906.1 27.9 907.5 28.6C909 29.3 910.5 29.9 910.9 29.9C911.3 29.9 913.7 31 916.2 32.2C918.6 33.4 921 34.4 921.4 34.4C922.4 34.4 944.9 45.7 945.4 46.4C945.5 46.7 947.2 47.7 949.1 48.7C951 49.6 952.7 50.6 952.8 50.9C953 51.2 954.7 52.2 956.5 53.2C958.3 54.1 960.6 55.5 961.6 56.1C962.5 56.8 964 57.8 964.8 58.4C965.6 59 967.1 59.9 968 60.5C969 61.1 970.6 62.2 971.8 63C972.9 63.8 974.5 64.8 975.2 65.2C976 65.7 977.8 67.1 979.1 68.2C980.5 69.4 981.8 70.4 982.1 70.4C982.4 70.4 984.2 71.9 986.2 73.8C988.2 75.7 990.4 77.6 991.3 78C995.6 80.2 995.2 73 995.4 151.9C995.5 220.3 995.5 225.5 994.5 225.5C993.7 225.5 992.5 222.6 992.5 220.5C992.5 219.3 992.2 217.8 991.8 217.1C991.4 216.4 991 215.1 991 214.2C991 213.3 990.7 211.9 990.3 211C989.1 207.9 988.4 205.8 988 203.6C987.8 202.4 987.4 200.6 987 199.6C986.7 198.6 986.1 197.1 985.8 196.1C985.4 195.1 984.9 193.6 984.6 192.6C984.2 191.7 983.8 190.2 983.5 189.4C982.8 186.7 982 184.5 980.5 181.3C979.7 179.5 979 177.8 979 177.4C979 177 977.4 173.3 975.3 169.2C973.2 165.1 971.6 161.3 971.6 160.7C971.6 160.2 971 159.1 970.4 158.3C969.7 157.6 968.2 154.9 966.9 152.4C965.6 149.8 964.4 147.6 964.1 147.5C963.8 147.3 962.8 145.6 961.8 143.8C960.8 142 959.5 139.7 958.8 138.7C958.2 137.8 957.1 136.3 956.6 135.5C956 134.7 955 133.2 954.4 132.3C953.8 131.3 952.7 129.7 952 128.5C951.2 127.4 950.2 125.8 949.7 125C949.2 124.2 947.6 122.2 946 120.4C944.4 118.7 943.1 117 943.1 116.7C943.1 116.4 941.9 114.9 940.4 113.4C939 111.8 937.4 109.9 937 109C936 107.2 908.1 79.3 907.3 79.3C906.9 79.3 904.9 77.7 902.8 75.7C900.6 73.7 898.1 71.7 897.2 71.1C893.6 68.9 892.3 68 890.4 66.4C889.3 65.4 887.7 64.2 886.9 63.7C886.1 63.3 884.5 62.2 883.2 61.4C882 60.6 880.3 59.5 879.6 59C878.8 58.5 877.5 57.7 876.8 57.1C876.1 56.5 874.1 55.3 872.4 54.5C870.7 53.6 869.2 52.7 869 52.4C868.6 51.7 846 40.4 845 40.4C844.6 40.4 842.9 39.7 841.3 38.9C839.7 38.1 838 37.4 837.6 37.4C837.1 37.4 835.5 36.8 833.8 35.9C832.2 35.1 830.5 34.4 830.1 34.4C829.7 34.4 828.6 34.1 827.7 33.7C824.7 32.5 822.6 31.8 820.4 31.4C818.1 31.1 816.1 30.4 813 29.1C812.1 28.8 810.6 28.4 809.7 28.4C808.9 28.4 807.6 28.1 806.9 27.7C806.2 27.3 804.5 27 803.1 26.9C801.8 26.9 800.1 26.6 799.4 26.2C798.6 25.8 796.6 25.5 794.2 25.4C791.7 25.4 789.7 25.1 788.9 24.7C788 24.2 785.8 24 780.7 24C775.6 23.9 773.4 23.7 772.5 23.2C771.6 22.7 769.5 22.5 765 22.5C760.5 22.5 758.4 22.7 757.5 23.2C756.6 23.7 754.3 23.9 749.3 24C744.2 24 741.9 24.2 741 24.7C740.3 25.1 738.4 25.4 736.5 25.4C734.7 25.5 732.7 25.8 732 26.2C731.3 26.6 730 26.9 729 26.9C728.1 27 726.7 27.3 726 27.7C725.4 28.1 724.1 28.4 723.2 28.4C722.3 28.4 720.9 28.8 720 29.1C716.9 30.4 714.8 31.1 712.6 31.4C709.9 31.9 707.8 32.6 703.7 34.5C702 35.3 700.2 35.9 699.8 35.9C698.9 35.9 676.3 47.2 675.9 47.9C675.7 48.2 674.2 49.1 672.5 50C670.8 50.8 668.7 52.2 667.8 53C666.3 54.5 665.2 55.3 661.2 57.6C660.3 58.2 658.1 59.9 656.4 61.5C654.6 63.1 652.9 64.4 652.6 64.4C651.7 64.4 625.3 90.8 624.4 92.6C624 93.4 622.4 95.3 620.9 96.9C619.5 98.5 618.3 100 618.3 100.2C618.3 100.5 617.3 101.9 616.1 103.2C615 104.5 613.6 106.3 613.2 107.1C612.7 107.9 611.6 109.5 610.8 110.8C610 112 608.9 113.7 608.4 114.5C607.9 115.2 607.1 116.5 606.5 117.2C605.9 117.9 604.7 119.9 603.9 121.6C603 123.3 602.1 124.8 601.8 125C601.1 125.4 586.8 154 586.8 154.9C586.8 155.3 586.2 157.1 585.4 158.8C583.9 162.1 583 164.5 582.4 166.9C582.2 167.7 581.4 169.6 580.7 171C579.9 172.4 579.3 174 579.3 174.4C579.3 174.8 579 175.9 578.7 176.8C577.4 179.8 576.7 181.9 576.3 184.1C576 186.4 575.3 188.4 574 191.5C573.7 192.4 573.3 193.9 573.3 194.8C573.3 195.6 573 196.9 572.6 197.6C572.2 198.3 571.9 199.6 571.9 200.5C571.9 201.3 571.5 202.8 571.2 203.7C569.9 206.9 569.2 208.8 568.9 211.1C568.7 212.3 568.3 213.8 568 214.4C567.6 215 567.4 216.2 567.3 217.2C567.3 218.1 567 219.4 566.6 220.1C566.2 220.7 565.9 222.1 565.9 223.1C565.8 224 565.5 225.4 565.1 226C564.7 226.7 564.4 228.4 564.4 229.8C564.4 231.2 564 232.8 563.6 233.5C563.2 234.2 562.9 235.6 562.9 236.5C562.9 237.5 562.5 238.8 562.1 239.5C561.7 240.2 561.4 241.9 561.4 243.3C561.4 244.6 561 246.3 560.6 247C560.2 247.7 559.9 249.4 559.9 250.7C559.9 252.1 559.5 253.8 559.1 254.5C558.7 255.2 558.4 256.9 558.4 258.2C558.4 259.6 558 261.3 557.6 262C557.2 262.7 556.9 264 556.9 265C556.9 265.9 556.5 267.3 556.1 268C555.7 268.7 555.4 270.3 555.4 271.7C555.4 273.1 555 274.8 554.6 275.4C554.2 276.2 553.9 278.1 553.9 279.9C553.9 281.8 553.5 283.7 553.1 284.4C552.8 285.1 552.4 286.8 552.4 288.2C552.4 289.5 552 291.2 551.6 291.9C551.3 292.6 550.9 294.3 550.9 295.7C550.9 297 550.5 298.7 550.1 299.4C549.8 300.1 549.4 301.8 549.4 303.1C549.4 304.5 549 306.2 548.7 306.9C548.2 307.6 547.9 309.5 547.9 311.4C547.9 313.2 547.6 315.2 547.2 315.9C546.8 316.6 546.4 318.2 546.4 319.6C546.4 321 546.1 322.7 545.7 323.4C545.3 324 544.9 325.7 544.9 327.1C544.9 328.5 544.6 330.2 544.2 330.8C543.8 331.5 543.4 333.2 543.4 334.6C543.4 336 543.1 337.6 542.7 338.3C542.3 339 541.9 340.7 541.9 342.1C541.9 343.4 541.6 345.1 541.2 345.8C540.8 346.5 540.4 348.2 540.4 349.6C540.4 350.9 540.1 352.6 539.7 353.3C539.3 354 538.9 355.7 538.9 357C538.9 358.4 538.6 360.1 538.2 360.8C537.8 361.5 537.4 362.8 537.4 363.8C537.4 364.7 537.1 366.1 536.7 366.8C536.3 367.5 535.9 369.1 535.9 370.5C535.9 371.9 535.6 373.6 535.2 374.3C534.8 374.9 534.5 376.3 534.4 377.2C534.4 378.2 534.1 379.6 533.7 380.2C533.3 380.9 533 382.3 532.9 383.2C532.9 384.2 532.6 385.5 532.2 386.2C531.8 386.9 531.5 388.3 531.4 389.2C531.4 390.2 531.1 391.5 530.7 392.2C530.3 392.9 530 394.2 530 395.1C529.9 396 529.6 397.4 529.3 398.3C528 401.4 527.3 403.4 526.9 405.7C526.6 407.8 526 409.8 524.8 412.7C524.5 413.4 524.1 414.9 523.9 416.2C523.5 418.7 522.9 420.5 521 425.1C519.5 428.7 518.6 431.1 518 433.4C517.3 435.7 516.5 438.1 515 441.6C513.4 445.3 512.6 447.7 512 449.9C511.5 451.8 494.7 485.3 494 485.8C493.7 486 492.7 487.6 491.7 489.4C490.8 491.3 489.4 493.6 488.8 494.5C488.1 495.5 487.1 496.9 486.5 497.8C485.9 498.6 485 500 484.4 501C483.8 501.9 482.7 503.6 481.9 504.7C481.2 505.8 480.1 507.4 479.7 508.2C479.2 509 477.8 510.7 476.7 512.1C475.5 513.4 474.6 514.7 474.6 515C474.6 515.3 472.9 517.3 470.8 519.5C468.8 521.6 467.1 523.7 467.1 524C467.1 524.9 442.2 549.8 440.4 550.7C439.5 551.2 437.6 552.7 436 554.2C434.5 555.7 433 556.9 432.7 556.9C432.4 556.9 430.7 558.2 428.9 559.9C427.1 561.5 425.5 562.9 425.2 562.9C424.9 562.9 423.6 563.8 422.2 565C420.9 566.2 419.2 567.5 418.4 568C417.6 568.5 416 569.5 414.9 570.2C413.8 571 412.1 572.1 411.1 572.7C410.2 573.3 408.8 574.3 407.9 574.8C407.1 575.4 405.7 576.4 404.7 577.1C403.7 577.8 401.4 579.1 399.6 580.1C397.8 581 396.1 582 396 582.3C395.8 582.6 394.1 583.6 392.2 584.6C390.3 585.5 388.6 586.5 388.5 586.8C388 587.5 359.5 601.8 358.5 601.8C358.1 601.8 356.4 602.5 354.8 603.3C353.2 604.1 351.5 604.8 351.1 604.8C350.6 604.8 348.4 605.7 346.2 606.9C343.9 608 341.4 609.1 340.6 609.3C339.7 609.5 338.3 610 337.3 610.3C336.4 610.6 334.8 611.2 333.8 611.5C332.9 611.9 331.3 612.4 330.3 612.7C329.4 613.1 327.9 613.5 327.1 613.8C326.3 614 324.8 614.5 323.9 614.8C322.9 615.1 321.3 615.7 320.4 616C319.4 616.4 317.8 616.9 316.9 617.3C315.9 617.6 314.1 618.1 312.9 618.3C310.6 618.6 308.6 619.3 305.5 620.6C304.6 620.9 303.1 621.3 302.3 621.3C301.4 621.3 300.1 621.6 299.4 622C298.7 622.4 297.4 622.7 296.4 622.8C295.4 622.8 294.1 623.1 293.4 623.5C292.7 623.9 291 624.2 289.7 624.3C288.3 624.3 286.6 624.6 285.9 625C285.2 625.4 283.6 625.7 282.2 625.7C280.8 625.8 279.1 626.1 278.4 626.5C277.7 626.9 275.8 627.2 274 627.2C272.1 627.3 270.2 627.6 269.5 628C268.6 628.5 266.7 628.7 263.7 628.7C260.8 628.7 258.4 629 257.3 629.5C256.1 630 253.8 630.2 249.8 630.2C245.4 630.2 244 630.4 243.5 631C242.6 632.1 193.1 632.1 192.1 631ZM54.4 562.6C48.7 557 43.8 552.4 43.4 552.4C43 552.4 37.4 547.1 31 540.7C24.5 534.3 18.5 528.7 17.7 528.3C16.9 527.9 13.6 524.9 10.5 521.7C4.7 516 4.7 516 4.6 430.3C4.5 351 4.5 344.6 5.3 343.7C6.2 342.8 173.4 342.3 175.9 343.3C178 344.1 173.9 345.8 169.7 345.8C167.4 345.8 165.4 346.1 164.7 346.6C164 346.9 162.3 347.3 160.9 347.3C159.6 347.3 157.9 347.7 157.2 348.1C156.5 348.4 154.8 348.8 153.4 348.8C152.1 348.8 150.4 349.2 149.7 349.6C149 349.9 147.7 350.3 146.8 350.3C146 350.3 144.5 350.6 143.6 351C140.5 352.3 138.5 352.9 136.2 353.3C135 353.5 133.2 354 132.2 354.3C131.3 354.6 129.7 355.2 128.7 355.5C127.8 355.9 126.2 356.4 125.2 356.8C124.3 357.1 122.8 357.5 122 357.8C121.2 358 118.7 359.1 116.4 360.2C114.1 361.3 112 362.3 111.5 362.3C110.6 362.3 103 366.1 102.5 366.8C102.4 367.1 100.7 368 98.9 369C97.1 369.9 95 371.3 94.3 372C93.6 372.7 92.3 373.8 91.3 374.3C89.4 375.3 78.7 386 77 388.8C73.2 394.6 69.4 403.8 68.9 407.9C68.7 409.6 68.3 411.4 68 412C67.5 412.9 67.4 431.2 67.4 492.4C67.4 574.5 67.4 572.9 65.4 572.9C65 572.9 60.1 568.3 54.4 562.6ZM933.2 572.3C932.8 571.8 932.6 553 932.6 490.8C932.6 421.6 932.5 409.7 931.9 408.7C931.5 408 931.2 406.7 931.2 405.8C931.1 404.9 930.5 402.8 929.6 401.2C928.8 399.6 928.1 397.8 928.1 397.3C928.1 396.9 927.5 395.4 926.8 394.2C926 392.9 925 391.1 924.4 390.2C923 387.8 909.3 373.9 907.2 372.7C905.3 371.6 902.7 369.9 900.7 368.4C899 367 886.4 360.8 885.5 360.8C885.1 360.8 883.3 360.1 881.6 359.3C878.4 357.9 876.1 357 873.5 356.3C872.7 356.1 871.2 355.6 870.3 355.3C869.3 354.9 867.7 354.4 866.8 354C865.8 353.7 864.2 353.2 863.3 352.8C862.3 352.5 860.5 352 859.3 351.8C858 351.6 856.5 351.2 855.9 350.9C855.3 350.6 854.1 350.3 853.2 350.3C852.3 350.3 851 349.9 850.3 349.6C849.6 349.2 847.9 348.8 846.6 348.8C845.2 348.8 843.5 348.4 842.8 348.1C842.1 347.7 840.4 347.3 839.1 347.3C837.7 347.3 836 346.9 835.3 346.6C834.6 346.2 832.7 345.8 831.1 345.8C827.6 345.8 823.7 344 825.6 343.3C826.1 343.1 864.9 342.9 911.8 342.8C997 342.8 997 342.8 997 429.1C997 498.2 996.9 515.5 996.4 515.5C996 515.5 991.4 519.9 986 525.2C980.7 530.6 975.6 535.3 974.8 535.8C974 536.2 968 541.8 961.6 548.2C955.1 554.6 949.5 559.9 949.1 559.9C948.8 559.9 945.5 562.8 941.9 566.4C935.3 572.8 934.4 573.4 933.2 572.3ZM3 226.7C3 224.5 4.4 222.3 5.3 223.2C6.1 224 6 227.4 5.3 228.2C3.7 229.7 3 229.3 3 226.7ZM4.7 219.4C4.6 218.5 4.5 187.1 4.6 149.6C4.8 75 4.4 78.8 11.7 75C12.5 74.6 14.5 73 16.1 71.5C17.6 70.1 19.1 68.9 19.4 68.9C19.7 68.9 21 67.9 22.4 66.7C23.7 65.6 25.5 64.2 26.2 63.7C27 63.3 28.7 62.2 29.9 61.4C31.2 60.6 32.8 59.5 33.6 59C34.4 58.5 35.6 57.7 36.4 57.1C37.1 56.5 39 55.3 40.7 54.4C43.6 52.9 45.9 51.4 48.4 49.5C50.1 48.2 80.7 32.9 81.6 32.9C82 32.9 83.7 32.3 85.3 31.4C87 30.6 88.6 29.9 89.1 29.9C89.5 29.9 91.9 29 94.4 27.8C99 25.6 101.1 24.8 104 24C104.9 23.7 106.3 23.3 107.3 22.9C108.2 22.6 109.8 22 110.8 21.7C111.7 21.4 113.3 20.8 114.3 20.5C115.2 20.1 117 19.7 118.3 19.5C120.4 19.1 122.4 18.5 125.2 17.3C125.9 17 127.5 16.6 128.7 16.4C131 16.1 133 15.5 136.1 14.2C137 13.8 138.5 13.5 139.4 13.5C140.2 13.4 141.5 13.1 142.2 12.7C142.9 12.3 144.6 12 146 12C147.3 12 149 11.6 149.7 11.2C150.4 10.8 151.7 10.5 152.7 10.5C153.7 10.5 155 10.1 155.7 9.7C156.4 9.3 158.3 9 160.2 9C162 9 164 8.6 164.7 8.2C165.4 7.8 167.4 7.5 169.9 7.5C172.4 7.5 174.4 7.2 175.1 6.7C175.9 6.3 177.8 6 180.2 6C182.4 6 184.8 5.7 185.8 5.2C187 4.7 189.4 4.5 193.3 4.5C197.7 4.5 199.1 4.3 199.6 3.7C200.5 2.6 260.5 2.6 261.5 3.7C262 4.3 263.3 4.5 267 4.5C270.3 4.5 272.6 4.7 273.8 5.2C274.9 5.7 277.2 6 280.1 6C283.1 6 285.1 6.3 285.9 6.7C286.7 7.2 288.7 7.5 291.2 7.5C293.7 7.5 295.6 7.8 296.4 8.2C297.1 8.6 298.8 9 300.1 9C301.5 9 303.2 9.3 303.9 9.7C304.6 10.1 306.3 10.5 307.6 10.5C309 10.5 310.7 10.8 311.4 11.2C312.1 11.6 313.4 12 314.4 12C315.3 12 316.7 12.3 317.4 12.7C318.1 13.1 319.3 13.4 320.2 13.5C321.1 13.5 322.6 13.8 323.5 14.2C326.5 15.4 328.6 16.1 330.8 16.5C332.1 16.7 333.9 17.1 334.8 17.5C335.8 17.8 337.4 18.4 338.3 18.7C339.3 19 340.9 19.6 341.8 19.9C342.8 20.3 344.2 20.7 345.1 21C347 21.5 349.6 22.4 351.7 23.3C352.6 23.6 353.7 24 354.1 24C354.5 24 356.2 24.6 357.8 25.4C359.4 26.3 361.1 26.9 361.5 26.9C361.9 26.9 364.3 28 366.8 29.2C369.2 30.4 371.6 31.4 372 31.4C373 31.4 401.5 45.7 401.9 46.4C402.1 46.7 403.8 47.7 405.6 48.7C408.8 50.4 411.1 51.8 413.7 53.8C414.4 54.3 416.3 55.5 417.9 56.3C421.8 58.4 423.7 59.7 426.7 62.3C428.1 63.4 429.4 64.4 429.6 64.4C429.9 64.4 431.2 65.4 432.6 66.6C434 67.9 435.4 68.9 435.6 68.9C435.9 68.9 437.2 69.9 438.6 71.1C440 72.3 441.4 73.4 441.6 73.4C441.9 73.4 443.6 74.7 445.4 76.3C447.1 78 448.8 79.3 449.2 79.3C449.5 79.3 452.4 81.9 455.5 85C458.7 88.1 462 91 462.8 91.5C465.2 92.7 477.5 105.4 477.5 106.7C477.5 108.3 475.4 112.3 473.8 113.8C473.1 114.5 472 115.8 471.5 116.8C470.5 118.6 468.7 121.2 467.2 123.3C466.6 123.9 465.5 125.9 464.7 127.6C463.8 129.3 462.9 130.8 462.6 131C462.3 131.2 460.9 133.5 459.6 136.2C458.2 138.9 456.9 141.3 456.6 141.5C455.9 141.9 453.6 146.5 453.6 147.4C453.6 147.9 452.3 150.7 450.8 153.8C449.2 156.9 447.8 160.1 447.6 160.9C447 163.1 446.2 165.5 444.6 169.2C442.6 173.9 442 175.6 441.7 178.1C440.5 185.3 437.6 184.8 433.4 176.6C432.4 174.7 431.4 173.1 431.1 172.9C430.8 172.7 429.5 170.4 428.1 167.7C426.8 165 425.4 162.6 425.2 162.4C424.9 162.2 423.9 160.6 422.9 158.7C422 156.8 420.9 155.1 420.7 154.9C420.4 154.8 419.4 153.2 418.6 151.5C417.7 149.8 416.6 147.9 416 147.1C415.4 146.4 414.5 145.2 414 144.4C413.6 143.6 412.6 142 411.8 140.9C411 139.8 409.9 138.1 409.3 137.2C408.7 136.2 407.8 134.8 407.2 134C406.6 133.2 405.6 131.7 405 130.8C404.4 129.8 403.3 128.2 402.6 127C401.8 125.9 400.8 124.3 400.3 123.5C399.8 122.7 398.7 121.2 397.7 120.1C396 118.2 395.2 117 393 113.3C392.4 112.3 390.7 110.2 389.1 108.5C387.5 106.7 386.2 105.1 386.2 104.8C386.2 104.5 384.9 102.8 383.2 101C381.6 99.3 380.2 97.6 380.2 97.2C380.2 96.3 352.3 68.4 350.3 67.4C349.3 66.9 347.3 65.2 345.8 63.6C344.3 62.1 342.3 60.4 341.3 59.8C338.9 58.5 336.5 56.8 333.8 54.6C330.3 51.8 328.5 50.6 323.3 47.9C320.6 46.6 318.3 45.2 318.1 44.9C317.7 44.2 304.1 37.4 303.2 37.4C302.7 37.4 301 36.8 299.3 36C296.1 34.5 293.8 33.7 291.2 32.9C290.3 32.7 288.9 32.2 287.9 31.9C287 31.6 285.4 31 284.4 30.7C283.5 30.4 281.9 29.8 280.9 29.5C280 29.1 278.2 28.7 276.9 28.5C275.7 28.3 274.2 27.9 273.6 27.5C273 27.2 271.8 26.9 270.9 26.9C270 26.9 268.7 26.6 268 26.2C267.2 25.8 265.2 25.5 262.7 25.4C260.2 25.4 258.3 25.1 257.5 24.7C256.6 24.2 254.3 24 249.3 24C244.2 23.9 241.9 23.7 241 23.2C239.3 22.2 227.8 22.2 226 23.2C225.1 23.7 222.9 23.9 217.8 24C212.7 24 210.5 24.2 209.6 24.7C208.8 25.1 206.8 25.4 204.3 25.4C201.9 25.5 199.9 25.8 199.1 26.2C198.4 26.6 197.1 26.9 196.1 26.9C195.1 27 193.8 27.3 193.1 27.7C192.4 28.1 191.1 28.4 190.2 28.4C189.3 28.4 188.1 28.7 187.5 29C186.9 29.4 185.4 29.8 184.1 30C182.9 30.2 181.1 30.6 180.1 31C179.2 31.3 177.6 31.9 176.6 32.2C175.7 32.5 174.1 33.1 173.2 33.4C172.2 33.7 170.7 34.2 169.9 34.4C167.3 35.2 165 36 161.8 37.5C160.1 38.3 158.3 38.9 157.9 38.9C157 38.9 128.4 53.2 128 53.9C127.8 54.2 126.3 55.1 124.6 56C122.9 56.8 121.1 57.9 120.6 58.3C119.7 59.1 118.3 60 114.8 62.1C113.9 62.7 112.2 63.9 111.1 64.9C109.2 66.5 108 67.4 104.3 69.6C103.4 70.2 101.2 71.9 99.5 73.5C97.7 75.1 96.1 76.3 95.8 76.3C95.4 76.3 92.4 79 89.1 82.3C85.7 85.6 82.7 88.3 82.3 88.3C81.4 88.3 72.9 96.8 72 98.6C71.6 99.4 68.7 102.7 65.6 105.8C62.4 109 59.9 111.9 59.9 112.2C59.9 112.5 58.5 114.2 56.9 116C55.2 117.8 53.9 119.5 53.9 119.7C53.9 120 52.9 121.3 51.8 122.7C50.6 124 49.2 125.8 48.7 126.8C46.2 130.9 45.5 131.9 44 133.4C43.2 134.3 41.8 136.4 41 138.1C40.1 139.8 39.2 141.3 38.9 141.5C38.6 141.6 37.6 143.3 36.7 145.2C35.7 147.1 34.7 148.8 34.4 149C33.7 149.4 21 174.9 21 175.9C21 176.3 20.3 178 19.5 179.6C18.6 181.3 18 183 18 183.4C18 183.8 17.4 185.3 16.6 186.8C15.9 188.2 15.1 190.4 14.9 191.6C14.7 192.9 14.3 194.6 14 195.6C13.6 196.6 13.1 198.1 12.7 199.1C12.4 200.1 11.8 201.6 11.5 202.6C11.1 203.6 10.7 205.4 10.5 206.6C10.1 208.8 9.5 210.9 8.2 214C7.8 214.9 7.5 216.2 7.5 216.9C7.5 220 5.2 222.2 4.7 219.4Z"/></symbol>
+</svg>
+
+<header id="topo">
+  <div class="wrap nav">
+    <a class="brand" href="#topo" aria-label="Gamenna, início">
+      <svg class="mono mono-sm" viewBox="0 0 1000 635" aria-hidden="true"><use href="#gg"></use></svg>
+      <span class="word">Gamenna</span>
+    </a>
+    <div class="nav-actions">
+      <a class="btn btn-sm btn-solid" href="#contato">Pedir proposta</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav-links" id="menu">
+      <a href="#diagnostico"><span class="n">I</span> Diagnóstico</a>
+      <a href="#servicos"><span class="n">II</span> Serviços</a>
+      <a href="#planos"><span class="n">III</span> Investimento</a>
+      <a href="#processo"><span class="n">IV</span> Como funciona</a>
+      <a href="#agencia"><span class="n">V</span> A agência</a>
+      <a href="#faq"><span class="n">VI</span> Perguntas</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="rail" aria-label="Índice do dossiê">
+  <a href="#diagnostico" data-rail>I<span>Diagnóstico</span></a>
+  <a href="#servicos" data-rail>II<span>Serviços</span></a>
+  <a href="#planos" data-rail>III<span>Investimento</span></a>
+  <a href="#processo" data-rail>IV<span>Como funciona</span></a>
+  <a href="#agencia" data-rail>V<span>A agência</span></a>
+  <a href="#faq" data-rail>VI<span>Perguntas</span></a>
+</nav>
+
+<main>
+
+<!-- ============ HERO / CAPA ============ -->
+<section class="hero" id="topo-hero">
+  <svg class="hero-mono-stage" viewBox="0 0 1000 635" aria-hidden="true"><use href="#gg"></use></svg>
+  <div class="wrap">
+    <div class="hero-top">
+      <span class="mono-tag rv">Gamenna — Dossiê 2026</span>
+      <span class="mono-tag rv">Indaiatuba, SP</span>
+    </div>
+    <h1 class="rv">Sua marca merece ser <em>lembrada</em>. E precisa vender hoje.</h1>
+    <div class="hero-foot">
+      <div>
+        <p class="lede rv">A Gamenna cuida da presença digital da sua empresa de ponta a ponta: identidade, conteúdo, criativos, anúncios e páginas que convertem. Marca construída com cuidado, resultado medido todo mês.</p>
+        <div class="hero-cta rv">
+          <a class="btn btn-solid" href="#contato">Quero uma proposta</a>
+          <a class="btn btn-ghost" href="#servicos">Ver os serviços</a>
+        </div>
+      </div>
+      <span class="stamp rv"><span class="ring"></span>Estratégia &amp; Comunicação</span>
+    </div>
+    <div class="proof rv">
+      <div><span class="n">01</span><strong>Conta no seu nome</strong><span>As contas de anúncio e os perfis são seus, sempre.</span></div>
+      <div><span class="n">02</span><strong>Custo por lead na mesa</strong><span>A conversa é sobre quanto custa cada cliente que chega.</span></div>
+      <div><span class="n">03</span><strong>Atendimento direto</strong><span>Você fala com quem opera a sua conta, sem intermediário.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ I. DIAGNÓSTICO ============ -->
+<section class="sec diagnostico" id="diagnostico">
+  <div class="wrap">
+    <div class="folio rv"><span class="num">I</span><div><h2 class="h2">Postar todo dia<br>não é estratégia</h2></div></div>
+    <p class="lede rv">A maior parte das empresas que procura a gente já tenta faz tempo. O problema quase nunca é falta de esforço, é falta de direção.</p>
+    <div class="ledger">
+      <div class="ledger-row rv">
+        <span class="rn">i.</span>
+        <h3>Perfil bonito, caixa parada</h3>
+        <p>Conteúdo constante, engajamento razoável e nenhum caminho claro entre quem curte e quem compra. Falta a ponte.</p>
+      </div>
+      <div class="ledger-row rv">
+        <span class="rn">ii.</span>
+        <h3>Anúncio rodando no escuro</h3>
+        <p>Campanha montada às pressas, criativo genérico e página de destino confusa. O clique vem, o cliente não.</p>
+      </div>
+      <div class="ledger-row rv">
+        <span class="rn">iii.</span>
+        <h3>Marca que muda toda semana</h3>
+        <p>Cada peça com uma cor, uma fonte e um tom de voz diferente. Sem consistência, nenhuma marca vira referência.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ II. SERVIÇOS — ÍNDICE DE ESTÚDIO ============ -->
+<section class="sec servicos" id="servicos">
+  <div class="wrap">
+    <div class="folio rv"><span class="num">II</span><div><h2 class="h2">Tudo o que a sua empresa<br>precisa para crescer</h2></div></div>
+    <p class="lede rv">Dá para contratar um serviço isolado ou montar um pacote com o que faz sentido para o momento do seu negócio. A gente monta junto no diagnóstico.</p>
+
+    <div class="tiles">
+      <article class="tile rv" tabindex="0">
+        <div class="field" data-field="0"></div>
+        <div class="tile-in">
+          <span class="mono-tag">01 / Aquisição</span>
+          <h3>Gestão de Tráfego Pago</h3>
+          <div class="reveal"><p>Campanhas no Meta Ads e no Google Ads estruturadas para alcançar quem realmente tem intenção de comprar, com acompanhamento diário e otimização por custo por lead.</p></div>
+          <ul><li>Meta Ads</li><li>Google Ads</li><li>Remarketing</li><li>CPL</li></ul>
+        </div>
+      </article>
+      <article class="tile rv" tabindex="0">
+        <div class="field" data-field="1"></div>
+        <div class="tile-in">
+          <span class="mono-tag">02 / Presença</span>
+          <h3>Conteúdo e Redes Sociais</h3>
+          <div class="reveal"><p>Planejamento mensal, roteiros, copy e gestão do perfil com um fio condutor claro. Conteúdo que constrói autoridade e prepara o terreno para a venda acontecer.</p></div>
+          <ul><li>Instagram</li><li>Calendário</li><li>Copywriting</li></ul>
+        </div>
+      </article>
+      <article class="tile rv" tabindex="0">
+        <div class="field" data-field="2"></div>
+        <div class="tile-in">
+          <span class="mono-tag">03 / Produção</span>
+          <h3>Criativos e Audiovisual</h3>
+          <div class="reveal"><p>Direção, roteiro, captação e edição de peças feitas especificamente para anunciar. Campanha boa com criativo fraco não converte.</p></div>
+          <ul><li>Roteiro</li><li>Captação</li><li>Edição</li></ul>
+        </div>
+      </article>
+      <article class="tile rv" tabindex="0">
+        <div class="field" data-field="3"></div>
+        <div class="tile-in">
+          <span class="mono-tag">04 / Conversão</span>
+          <h3>Sites e Landing Pages</h3>
+          <div class="reveal"><p>Páginas rápidas, adaptadas ao celular e desenhadas para transformar visita em contato. Site institucional para vitrine, landing page para lead.</p></div>
+          <ul><li>Landing pages</li><li>Institucional</li><li>Conversão</li></ul>
+        </div>
+      </article>
+      <article class="tile rv" tabindex="0">
+        <div class="field" data-field="4"></div>
+        <div class="tile-in">
+          <span class="mono-tag">05 / Identidade</span>
+          <h3>Identidade Visual e Branding</h3>
+          <div class="reveal"><p>Naming, logotipo, paleta, tipografia e manual de marca. Um sistema visual coerente que funciona no anúncio, na fachada, no cartão e no perfil, sem improviso.</p></div>
+          <ul><li>Logotipo</li><li>Manual de marca</li><li>Papelaria</li></ul>
+        </div>
+      </article>
+      <article class="tile rv" tabindex="0">
+        <div class="field" data-field="5"></div>
+        <div class="tile-in">
+          <span class="mono-tag">06 / Atendimento</span>
+          <h3>Automação e IA no WhatsApp</h3>
+          <div class="reveal"><p>Atendimento automático que responde na hora, qualifica o interesse e agenda. O lead chega quente.</p></div>
+          <ul><li>WhatsApp</li><li>Qualificação</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ III. INVESTIMENTO ============ -->
+<section class="sec planos" id="planos">
+  <div class="wrap">
+    <div class="folio rv"><span class="num">III</span><div><h2 class="h2">Quatro níveis de parceria</h2></div></div>
+    <p class="lede rv">Cada plano parte de um momento diferente do negócio. A escolha sai do diagnóstico, nunca de um cardápio fechado antes da gente conhecer a sua operação.</p>
+
+    <div class="invest">
+      <div class="invest-row rv">
+        <span class="rn">Nível I</span>
+        <h3>Presença</h3>
+        <p>Para quem precisa existir bem. Perfil organizado, conteúdo constante e a marca no lugar certo, com consistência visual do primeiro post ao último.</p>
+        <span class="valor">Sob consulta</span>
+      </div>
+      <div class="invest-row destaque rv">
+        <span class="rn">Nível II</span>
+        <h3>Autoridade <span class="selo">Mais contratado</span></h3>
+        <p>Conteúdo e tráfego pago rodando juntos, com criativos produzidos por nós e acompanhamento de custo por lead. O ponto em que a conta começa a fechar.</p>
+        <span class="valor">Sob consulta</span>
+      </div>
+      <div class="invest-row rv">
+        <span class="rn">Nível III</span>
+        <h3>Domínio</h3>
+        <p>Operação completa de aquisição. Múltiplas campanhas, landing pages próprias, automação de atendimento e relatório mensal comentado com os próximos passos.</p>
+        <span class="valor">Sob consulta</span>
+      </div>
+      <div class="invest-row rv">
+        <span class="rn">Nível IV</span>
+        <h3>Legado</h3>
+        <p>Parceria de marca no ano inteiro. Direção de conteúdo, produção audiovisual recorrente e planejamento estratégico junto com a liderança da empresa.</p>
+        <span class="valor">Sob consulta</span>
+      </div>
+    </div>
+    <p class="planos-nota rv">O investimento em mídia é separado da remuneração da agência e fica na sua própria conta de anúncios. <a href="#contato">Peça uma proposta</a> e devolvemos escopo, prazo e valores por escrito.</p>
+  </div>
+</section>
+
+<!-- ============ IV. PROCESSO ============ -->
+<section class="sec processo" id="processo">
+  <div class="wrap">
+    <div class="folio rv"><span class="num">IV</span><div><h2 class="h2">Da primeira conversa<br>à campanha no ar</h2></div></div>
+    <p class="lede rv">Um processo curto, sem etapa desnecessária e sem promessa que não dá para cumprir.</p>
+
+    <div class="passos">
+      <div class="passo rv">
+        <span class="idx">01</span>
+        <h3>Você chama</h3>
+        <p>Manda uma mensagem contando o que a sua empresa faz e o que está te incomodando hoje. Sem formulário longo e sem cobrança por essa conversa.</p>
+      </div>
+      <div class="passo rv">
+        <span class="idx">02</span>
+        <h3>A gente estuda</h3>
+        <p>Analisamos o seu segmento, a concorrência e o estado atual da sua presença digital antes de propor qualquer coisa. É daqui que sai o escopo.</p>
+      </div>
+      <div class="passo rv">
+        <span class="idx">03</span>
+        <h3>Proposta e onboarding</h3>
+        <p>Você recebe o diagnóstico com escopo, prazos e valores. Aprovado, fazemos um briefing profundo para montar a estratégia e a linha de conteúdo.</p>
+      </div>
+      <div class="passo rv">
+        <span class="idx">04</span>
+        <h3>Execução e relatório</h3>
+        <p>Colocamos no ar, acompanhamos de perto e entregamos relatório mensal comentado, em português claro, com o que foi feito e o que vem a seguir.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ V. A AGÊNCIA ============ -->
+<section class="sec agencia" id="agencia">
+  <div class="wrap ag-grid">
+    <div class="ag-texto">
+      <div class="folio rv"><span class="num">V</span><div><h2 class="h2">Trabalho técnico,<br>conversa honesta</h2></div></div>
+      <p class="lede rv">A Gamenna nasceu em Indaiatuba e atende pequenas e médias empresas de todo o Brasil, em setores como energia solar, imobiliário, estética, alimentação e serviços profissionais.</p>
+      <p class="rv" style="margin-top:1.15rem;color:var(--creme-78)">Somos uma estrutura enxuta, e isso é vantagem: as decisões saem rápido, nada se perde em camadas de intermediário e você conversa com quem realmente cuida da sua conta. Marketing não é sorte nem mágica, é pesquisa, execução cuidadosa, medição e ajuste.</p>
+      <div class="hero-cta rv" style="margin-top:2.2rem">
+        <a class="btn" href="#contato">Falar com a gente</a>
+      </div>
+    </div>
+    <div class="valores rv">
+      <div class="valor-row">
+        <span class="rn">i.</span>
+        <div><h3>Transparência total</h3><p>Contas de anúncio no seu nome. Você vê o que foi investido, o que foi feito e o que voltou.</p></div>
+      </div>
+      <div class="valor-row">
+        <span class="rn">ii.</span>
+        <div><h3>Decisão por número</h3><p>Toda mudança de rota tem um motivo mensurável. Testamos, medimos e ajustamos.</p></div>
+      </div>
+      <div class="valor-row">
+        <span class="rn">iii.</span>
+        <div><h3>Marca com método</h3><p>Identidade, tom de voz e conteúdo caminhando na mesma direção, do post ao anúncio.</p></div>
+      </div>
+      <div class="valor-row">
+        <span class="rn">iv.</span>
+        <div><h3>Sem fidelidade forçada</h3><p>Trabalhamos para você querer ficar, não porque um contrato obriga.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VI. PERGUNTAS ============ -->
+<section class="sec faq" id="faq">
+  <div class="wrap">
+    <div class="folio rv"><span class="num">VI</span><div><h2 class="h2">Perguntas que a gente<br>ouve toda semana</h2></div></div>
+
+    <div class="faq-list rv">
+      <details>
+        <summary><span class="rn">01</span>Quanto custa?</summary>
+        <div class="resp">Depende do porte da empresa, dos canais escolhidos e do volume de trabalho envolvido, então não publicamos tabela fixa. Conte o seu cenário pelo WhatsApp ou por e-mail e devolvemos uma proposta com escopo e valores em até dois dias úteis.</div>
+      </details>
+      <details>
+        <summary><span class="rn">02</span>A verba de anúncios está incluída?</summary>
+        <div class="resp">Não. O valor pago ao Meta e ao Google é separado da remuneração da agência e sai da sua própria conta de anúncios, no seu nome. Assim você enxerga exatamente quanto foi para mídia e quanto foi para o trabalho.</div>
+      </details>
+      <details>
+        <summary><span class="rn">03</span>Em quanto tempo aparece resultado?</summary>
+        <div class="resp">Tráfego pago costuma trazer os primeiros contatos já nos primeiros dias, ainda em fase de ajuste. Construção de marca e conteúdo é trabalho de médio prazo, com evolução perceptível ao longo dos primeiros meses. Ninguém sério promete número exato antes de começar.</div>
+      </details>
+      <details>
+        <summary><span class="rn">04</span>Vocês atendem fora de Indaiatuba?</summary>
+        <div class="resp">Sim. Somos de Indaiatuba, no interior de São Paulo, e atendemos clientes de todo o Brasil de forma remota, com reuniões on-line e contato por WhatsApp no horário comercial.</div>
+      </details>
+      <details>
+        <summary><span class="rn">05</span>Preciso ter site para anunciar?</summary>
+        <div class="resp">É altamente recomendável. As plataformas avaliam a página de destino, e um site claro e rápido aumenta bastante a chance de aprovação e de conversão. Se você ainda não tem, a gente cria.</div>
+      </details>
+      <details>
+        <summary><span class="rn">06</span>Quem produz os vídeos e as fotos?</summary>
+        <div class="resp">Nós produzimos. Roteiro, direção, captação e edição fazem parte do escopo nos planos que incluem audiovisual. Também trabalhamos com material que você já tem, quando faz sentido aproveitar.</div>
+      </details>
+      <details>
+        <summary><span class="rn">07</span>Tem contrato e fidelidade?</summary>
+        <div class="resp">Todo trabalho é formalizado por contrato com escopo, prazos, valores e condições de encerramento por escrito. Existem descontos para períodos mais longos, mas nenhum plano prende você por multa.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="sec cta" id="contato">
+  <svg class="cta-mono" viewBox="0 0 1000 635" aria-hidden="true"><use href="#gg"></use></svg>
+  <div class="wrap">
+    <div class="cta-top">
+      <span class="mono-tag rv">Fim do dossiê</span>
+      <span class="stamp rv"><span class="ring"></span>Vamos conversar</span>
+    </div>
+    <h2 class="rv">Conte o que a sua empresa precisa</h2>
+    <p class="lede rv">Manda uma mensagem com o seu segmento e o seu objetivo. A gente estuda o cenário e responde com um diagnóstico e uma proposta, sem cobrar pela análise inicial.</p>
+    <div class="cta-acoes rv">
+      <a class="btn btn-solid" href="https://wa.me/551989102152?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20uma%20proposta." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a class="btn btn-ghost" href="mailto:contato@gamenna.co">contato@gamenna.co</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot">
+        <a class="brand" href="#topo" aria-label="Gamenna, início">
+          <svg class="mono mono-sm" viewBox="0 0 1000 635" aria-hidden="true"><use href="#gg"></use></svg>
+          <span class="word">Gamenna</span>
+        </a>
+        <p class="foot-desc">Agência de marketing e comunicação em Indaiatuba (SP) que ajuda pequenas e médias empresas de todo o Brasil a construir marca e atrair cliente com estratégia, criação e dado.</p>
+      </div>
+      <div class="foot">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="#servicos">Tráfego pago</a></li>
+          <li><a href="#servicos">Conteúdo e redes sociais</a></li>
+          <li><a href="#servicos">Criativos e audiovisual</a></li>
+          <li><a href="#servicos">Sites e landing pages</a></li>
+          <li><a href="#servicos">Identidade visual</a></li>
+          <li><a href="#servicos">Automação no WhatsApp</a></li>
+        </ul>
+      </div>
+      <div class="foot">
+        <h4>A agência</h4>
+        <ul>
+          <li><a href="#planos">Investimento</a></li>
+          <li><a href="#processo">Como funciona</a></li>
+          <li><a href="#agencia">Quem somos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div class="foot">
+        <h4>Fale com a gente</h4>
+        <ul>
+          <li><a href="https://wa.me/551989102152" target="_blank" rel="noopener">(19) 8910-2152</a></li>
+          <li><a href="mailto:contato@gamenna.co">contato@gamenna.co</a></li>
+          <li><a href="https://instagram.com/gamenna.co" target="_blank" rel="noopener">@gamenna.co</a></li>
+        </ul>
+        <p style="margin-top:1.2rem;line-height:1.6">Rua Vitoriano Salut, 241<br>Chácara Belvedere, Indaiatuba/SP<br>CEP 13.331-151</p>
+        <p style="margin-top:1rem;line-height:1.6">Segunda a sexta, das 9h às 18h</p>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Gamenna &amp; Co. Todos os direitos reservados.</span>
+      <span>62.930.966 Isabelle Torrestein · CNPJ 62.930.966/0001-85 · Indaiatuba/SP</span>
+    </div>
+  </div>
+</footer>
+
+<a class="zap" href="https://wa.me/551989102152?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Gamenna." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.86 1.21 3.06c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.71 2-1.4.25-.69.25-1.28.17-1.4-.07-.13-.27-.2-.57-.35zM12.04 2C6.58 2 2.13 6.44 2.13 11.9c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.38a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.65-1.03-5.13-2.9-7A9.82 9.82 0 0 0 12.04 2zm0 18.02h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.05-.2-.31a8.19 8.19 0 0 1-1.26-4.37c0-4.53 3.7-8.22 8.25-8.22 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.53-3.69 8.22-8.24 8.22z"/></svg>
+</a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hasGsap = window.gsap && window.ScrollTrigger;
+  if(hasGsap){ gsap.registerPlugin(ScrollTrigger); }
+
+  // header sólido no scroll
+  var h=document.querySelector('header');
+  var onScroll=function(){ h.classList.toggle('solid', window.scrollY>40); };
+  onScroll(); window.addEventListener('scroll',onScroll,{passive:true});
+
+  // menu mobile
+  var b=document.getElementById('burger'), m=document.getElementById('menu');
+  b.addEventListener('click',function(){
+    var open=b.getAttribute('aria-expanded')==='true';
+    b.setAttribute('aria-expanded',String(!open));
+    m.classList.toggle('open',!open);
+  });
+  m.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){ b.setAttribute('aria-expanded','false'); m.classList.remove('open'); });
+  });
+
+  // ---- peças de estúdio: campos texturizados abstratos, na paleta, sem fotos ----
+  (function(){
+    var mono=document.querySelector('#gg path').getAttribute('d');
+    var recipes=[
+      'radial-gradient(120% 140% at 15% 0%, rgba(145,178,221,.5), transparent 60%), linear-gradient(160deg, #571a1e, #2a1210)',
+      'radial-gradient(100% 120% at 100% 100%, rgba(145,178,221,.35), transparent 55%), linear-gradient(200deg, #4a1519, #1e0b07)',
+      'conic-gradient(from 210deg at 30% 30%, #571a1e, #91b2dd 35%, #2a1210 70%, #571a1e)',
+      'radial-gradient(90% 110% at 0% 100%, rgba(253,246,238,.14), transparent 50%), linear-gradient(140deg, #2a1210, #571a1e)',
+      'radial-gradient(140% 100% at 100% 0%, rgba(145,178,221,.4), transparent 60%), linear-gradient(210deg, #6e2529, #1e0b07)',
+      'radial-gradient(100% 100% at 50% 100%, rgba(145,178,221,.3), transparent 55%), linear-gradient(170deg, #571a1e, #150705)'
+    ];
+    document.querySelectorAll('.tile .field').forEach(function(el,i){
+      el.style.backgroundImage = recipes[i % recipes.length];
+      var svg = "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 635'><path fill='%23fdf6ee' fill-opacity='0.06' fill-rule='evenodd' d='"+mono+"'/></svg>";
+      el.style.backgroundImage += ", url(\"data:image/svg+xml,"+svg+"\")";
+      el.style.backgroundSize = 'cover, 340px auto';
+      el.style.backgroundPosition = 'center, ' + (20 + i*15) + '% ' + (30 + i*10) + '%';
+      el.style.backgroundRepeat = 'no-repeat, no-repeat';
+    });
+  })();
+
+  if(!hasGsap || reduced){
+    document.querySelectorAll('.rv').forEach(function(el){ el.style.opacity=1; el.style.transform='none'; });
+    return;
+  }
+
+  // ---- reveal em lote ----
+  ScrollTrigger.batch('.rv', {
+    start:'top 88%',
+    onEnter: function(els){
+      gsap.to(els, { opacity:1, y:0, duration:.9, ease:'expo.out', stagger:.08, overwrite:true });
+    },
+    once:true
+  });
+
+  // ---- índice / rail: destaca a seção ativa ----
+  var railLinks = gsap.utils.toArray('.rail a');
+  var sectionIds = ['diagnostico','servicos','planos','processo','agencia','faq'];
+  sectionIds.forEach(function(id, i){
+    var target = document.getElementById(id);
+    if(!target) return;
+    ScrollTrigger.create({
+      trigger: target,
+      start: 'top 55%',
+      end: 'bottom 55%',
+      onToggle: function(self){
+        if(self.isActive) railLinks.forEach(function(a,j){ a.classList.toggle('active', j===i); });
+      }
+    });
+  });
+
+  // ---- hero: monograma como palco, escala e esmaece ao rolar ----
+  gsap.to('.hero-mono-stage', {
+    yPercent: 12, scale: 1.08, opacity: .02,
+    ease:'none',
+    scrollTrigger:{ trigger:'.hero', start:'top top', end:'bottom top', scrub:true }
+  });
+
+  // ---- peças de serviço: rótulo segue o cursor (assinatura da seção) ----
+  document.querySelectorAll('.tile').forEach(function(tile){
+    var quickX = gsap.quickTo(tile.querySelector('.field'), 'x', {duration:.6, ease:'power3'});
+    var quickY = gsap.quickTo(tile.querySelector('.field'), 'y', {duration:.6, ease:'power3'});
+    tile.addEventListener('mousemove', function(e){
+      var r = tile.getBoundingClientRect();
+      var x = (e.clientX - r.left - r.width/2) * .04;
+      var y = (e.clientY - r.top - r.height/2) * .04;
+      quickX(x); quickY(y);
+    });
+    tile.addEventListener('mouseleave', function(){ quickX(0); quickY(0); });
+  });
+
+  // ---- planos: linha do investimento entra com leve deslize ----
+  gsap.utils.toArray('.invest-row').forEach(function(row,i){
+    gsap.from(row, {
+      opacity:0, x:-18, duration:.7, ease:'expo.out',
+      scrollTrigger:{ trigger: row, start:'top 90%' }
+    });
+  });
+})();
+</script>
+</body>
+</html>
