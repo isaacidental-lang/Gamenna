@@ -1,0 +1,182 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font-size",
+        "value": ".6rem",
+        "createdAt": "2026-08-30T21:25:04.214Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": ".66rem",
+        "createdAt": "2026-08-30T21:25:04.276Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": ".68rem",
+        "createdAt": "2026-08-30T21:25:04.336Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": ".7rem",
+        "createdAt": "2026-08-30T21:25:04.397Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": ".72rem",
+        "createdAt": "2026-08-30T21:25:04.457Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": ".78rem",
+        "createdAt": "2026-08-30T21:25:04.519Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": ".8rem",
+        "createdAt": "2026-08-30T21:25:04.579Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": ".85rem",
+        "createdAt": "2026-08-30T21:25:04.640Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": ".87rem",
+        "createdAt": "2026-08-30T21:25:04.703Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": ".9rem",
+        "createdAt": "2026-08-30T21:25:04.767Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": ".92rem",
+        "createdAt": "2026-08-30T21:25:04.829Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": ".95rem",
+        "createdAt": "2026-08-30T21:25:04.890Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": ".96rem",
+        "createdAt": "2026-08-30T21:25:04.951Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": ".97rem",
+        "createdAt": "2026-08-30T21:25:05.012Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "1.1rem",
+        "createdAt": "2026-08-30T21:25:05.074Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "1.18rem",
+        "createdAt": "2026-08-30T21:25:05.138Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "1.3rem",
+        "createdAt": "2026-08-30T21:25:05.202Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "1.36rem",
+        "createdAt": "2026-08-30T21:25:05.262Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "1.5rem",
+        "createdAt": "2026-08-30T21:25:05.332Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "1.55rem",
+        "createdAt": "2026-08-30T21:25:05.396Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "1.58rem",
+        "createdAt": "2026-08-30T21:25:05.466Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "1.62rem",
+        "createdAt": "2026-08-30T21:25:05.530Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "1.9rem",
+        "createdAt": "2026-08-30T21:25:05.596Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "2.3rem",
+        "createdAt": "2026-08-30T21:25:05.659Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "4rem",
+        "createdAt": "2026-08-30T21:25:05.721Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "4.2rem",
+        "createdAt": "2026-08-30T21:25:05.785Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "8rem",
+        "createdAt": "2026-08-30T21:25:05.848Z",
+        "reason": "Deliberate fine-grained fluid type scale for an editorial dossier layout (micro-tags, ledger figures, tile/step headings, proof stats) already described as ranges in DESIGN.md's Typography > Hierarchy prose; Stitch's frontmatter schema only allows one representative fontSize per named role, so every value outside that single number reads as off-ramp even though it's inside the documented range. Reviewed individually against the shipped, finish-review-approved CSS -- not a regression."
+      },
+      {
+        "rule": "design-system-radius",
+        "value": "6px",
+        "createdAt": "2026-08-30T21:25:14.125Z",
+        "reason": "Scrollbar-thumb rounding is a browser-chrome detail, not a component shape token -- DESIGN.md's Shapes/rounded scale intentionally covers buttons/badges/circles only, per document.md's guidance not to pollute the scale with one-offs."
+      },
+      {
+        "rule": "design-system-radius",
+        "value": "2px",
+        "createdAt": "2026-08-30T21:25:14.189Z",
+        "reason": "focus-visible outline-offset radius is an accessibility affordance detail, not a component shape token -- same one-off exemption as the scrollbar thumb."
+      }
+    ]
+  }
+}

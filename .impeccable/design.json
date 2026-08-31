@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-30T00:00:00Z",
+  "title": "Design System: Gamenna",
+  "extensions": {
+    "colorMeta": {
+      "vinho": { "role": "primary", "displayName": "Vinho", "canonical": "#571a1e", "tonalRamp": ["#150705", "#2a1210", "#4a1519", "#571a1e", "#6e2529", "#8f3a3d", "#b8676a", "#dba3a5"] },
+      "vinho-luz": { "role": "primary", "displayName": "Vinho Luz", "canonical": "#6e2529", "tonalRamp": ["#1e0b07", "#3a1418", "#571a1e", "#6e2529", "#8a3438", "#a95a5d", "#c98a8c", "#e6bebf"] },
+      "vinho-fundo": { "role": "primary", "displayName": "Vinho Fundo", "canonical": "#4a1519", "tonalRamp": ["#150705", "#241012", "#3a1216", "#4a1519", "#5e1e22", "#7a3438", "#9c5f62", "#c49a9c"] },
+      "azul": { "role": "secondary", "displayName": "Azul Aço", "canonical": "#91b2dd", "tonalRamp": ["#182432", "#243a51", "#33526f", "#4a6f8f", "#6690b3", "#91b2dd", "#b3cbe8", "#dbe8f5"] },
+      "cacau": { "role": "neutral", "displayName": "Cacau", "canonical": "#1e0b07", "tonalRamp": ["#0a0302", "#150705", "#1e0b07", "#2a1210", "#3a1a15", "#4d281f", "#654034", "#8a6559"] },
+      "cacau-2": { "role": "neutral", "displayName": "Cacau Escuro", "canonical": "#150705", "tonalRamp": ["#050201", "#0a0402", "#150705", "#1e0b07", "#2a1210", "#3a1a15", "#4d281f", "#654034"] },
+      "creme": { "role": "neutral", "displayName": "Creme (Papel)", "canonical": "#fdf6ee", "tonalRamp": ["#3a3128", "#5c4f42", "#847462", "#ab9a86", "#cabcae", "#e6dccf", "#fdf6ee", "#fffdfb"] },
+      "linha": { "role": "neutral", "displayName": "Linha (hairline sobre escuro)", "canonical": "rgba(253,246,238,.14)", "tonalRamp": ["rgba(253,246,238,.05)", "rgba(253,246,238,.08)", "rgba(253,246,238,.11)", "rgba(253,246,238,.14)", "rgba(253,246,238,.18)", "rgba(253,246,238,.24)", "rgba(253,246,238,.32)", "rgba(253,246,238,.45)"] },
+      "linha-escura": { "role": "neutral", "displayName": "Linha (hairline sobre papel)", "canonical": "rgba(87,26,30,.18)", "tonalRamp": ["rgba(87,26,30,.06)", "rgba(87,26,30,.1)", "rgba(87,26,30,.14)", "rgba(87,26,30,.18)", "rgba(87,26,30,.24)", "rgba(87,26,30,.32)", "rgba(87,26,30,.45)", "rgba(87,26,30,.6)"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display / Hero", "purpose": "Hero h1 only, one italic azul emphasis word." },
+      "headline": { "displayName": "Headline / Section", "purpose": "Section .h2, paired beside the outline folio numeral." },
+      "title": { "displayName": "Title / Row", "purpose": "Ledger row, tile, and step h3 headings." },
+      "body": { "displayName": "Body", "purpose": "All paragraph copy, buttons, and nav labels (Helvetica)." },
+      "label": { "displayName": "Label / Ledger Figure", "purpose": "Every index numeral, price, tag, and mono caption (IBM Plex Mono)." },
+      "signature": { "displayName": "Signature Stamp", "purpose": "Script phrase used exactly twice: hero and closing CTA." }
+    },
+    "shadows": [
+      { "name": "floating-action", "value": "0 10px 30px rgba(0,0,0,.4)", "purpose": "Fixed WhatsApp button only — the one genuinely detached surface in the system." },
+      { "name": "active-index-ring", "value": "0 0 0 4px rgba(145,178,221,.1)", "purpose": "Ring around the active rail dot marker." }
+    ],
+    "motion": [
+      { "name": "reveal-ease", "value": "expo.out, 0.9s (0.7s for pricing rows)", "purpose": "GSAP tween applied when an .rv/.invest-row element crosses into view, triggered by IntersectionObserver (threshold .12) rather than ScrollTrigger viewport-percentage math." },
+      { "name": "panel-ease", "value": "cubic-bezier(.22,1,.36,1)", "purpose": "Mobile nav slide, tile field hover-scale, tile description reveal (grid-template-rows 0fr->1fr)." },
+      { "name": "reduced-motion-fallback", "value": "prefers-reduced-motion: reduce disables all transitions/animation and forces .rv elements to their resolved state", "purpose": "Accessibility baseline preserved from PRODUCT.md." }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "max-width: 680px" },
+      { "name": "tablet", "value": "max-width: 760px" },
+      { "name": "nav-collapse", "value": "max-width: 980px" },
+      { "name": "agency-grid-collapse", "value": "max-width: 1000px" },
+      { "name": "rail-visible", "value": "min-width: 981px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Solid CTA — creme fill, vinho text, fills azul on hover.",
+      "html": "<a class=\"ds-btn-solid\" href=\"#\">Quero uma proposta</a>",
+      "css": ".ds-btn-solid { display:inline-flex; align-items:center; justify-content:center; gap:.6rem; font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:.78rem; letter-spacing:.14em; text-transform:uppercase; padding:1rem 1.8rem; border:1px solid #fdf6ee; border-radius:1px; background:#fdf6ee; color:#571a1e; cursor:pointer; transition:background .3s,color .3s,border-color .3s,transform .3s; } .ds-btn-solid:hover, .ds-btn-solid:focus-visible { background:#91b2dd; border-color:#91b2dd; color:#571a1e; transform:translateY(-2px); } .ds-btn-solid:focus-visible { outline:2px solid #91b2dd; outline-offset:3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Outline secondary action beside a primary button.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\">Ver os serviços</a>",
+      "css": ".ds-btn-ghost { display:inline-flex; align-items:center; justify-content:center; gap:.6rem; font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:.78rem; letter-spacing:.14em; text-transform:uppercase; padding:1rem 1.8rem; border:1px solid rgba(253,246,238,.24); border-radius:1px; background:transparent; color:rgba(253,246,238,.78); cursor:pointer; transition:background .3s,color .3s,border-color .3s,transform .3s; } .ds-btn-ghost:hover, .ds-btn-ghost:focus-visible { border-color:#fdf6ee; color:#fdf6ee; transform:translateY(-2px); } .ds-btn-ghost:focus-visible { outline:2px solid #91b2dd; outline-offset:3px; }"
+    },
+    {
+      "name": "Ledger Row",
+      "kind": "custom",
+      "refersTo": "ledger-row",
+      "description": "The signature card replacement: a hairline-bordered row with a numeral, a heading, and body copy — used for problems, values, and process steps.",
+      "html": "<div class=\"ds-ledger\"><span class=\"ds-rn\">i.</span><h3 class=\"ds-ledger-h\">Perfil bonito, caixa parada</h3><p class=\"ds-ledger-p\">Conteúdo constante, engajamento razoável e nenhum caminho claro entre quem curte e quem compra.</p></div>",
+      "css": ".ds-ledger { display:grid; grid-template-columns:120px 1fr 1.35fr; gap:2rem; padding:2.3rem 0; border-top:1px solid rgba(253,246,238,.14); border-bottom:1px solid rgba(253,246,238,.14); align-items:start; background:#1e0b07; } .ds-rn { font-family:'Cormorant Garamond',Georgia,serif; font-style:italic; font-size:1.9rem; color:#91b2dd; line-height:1; } .ds-ledger-h { font-family:'Cormorant Garamond',Georgia,serif; font-weight:400; font-size:1.62rem; color:#fdf6ee; margin:0; } .ds-ledger-p { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; color:rgba(253,246,238,.52); font-size:.96rem; max-width:58ch; margin:0; }"
+    },
+    {
+      "name": "Investment Row (highlighted)",
+      "kind": "custom",
+      "refersTo": "ledger-row",
+      "description": "Pricing-tier ledger row on the cream page, with the one color-inverted 'destaque' state instead of a featured-card treatment.",
+      "html": "<div class=\"ds-invest-row ds-invest-destaque\"><span class=\"ds-rn\">Nível II</span><h3>Autoridade <span class=\"ds-selo\">Mais contratado</span></h3><p>Conteúdo e tráfego pago rodando juntos, com criativos produzidos por nós.</p><span class=\"ds-valor\">Sob consulta</span></div>",
+      "css": ".ds-invest-row { display:grid; grid-template-columns:90px 1.1fr 1.6fr auto; gap:1.5rem; align-items:center; padding:1.9rem 1.5rem; border-bottom:1px solid rgba(87,26,30,.18); font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; } .ds-invest-destaque { background:#571a1e; color:#fdf6ee; } .ds-invest-destaque .ds-rn { font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:#91b2dd; } .ds-invest-destaque h3 { font-family:'Cormorant Garamond',Georgia,serif; font-size:1.55rem; display:flex; align-items:center; gap:.7rem; margin:0; } .ds-selo { font-family:'IBM Plex Mono',monospace; font-size:.6rem; letter-spacing:.05em; text-transform:uppercase; color:#571a1e; background:#91b2dd; padding:.3rem .55rem; border-radius:1px; } .ds-invest-destaque p { color:rgba(253,246,238,.78); font-size:.92rem; margin:0; } .ds-invest-destaque .ds-valor { font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.05em; text-transform:uppercase; color:#91b2dd; white-space:nowrap; text-align:right; }"
+    },
+    {
+      "name": "Service Tile",
+      "kind": "card",
+      "refersTo": "tile-index",
+      "description": "Asymmetric duotone/conic color-block tile replacing an icon+heading+text service card; hard edges only, no radial glow, description reveals on hover/focus.",
+      "html": "<article class=\"ds-tile\" tabindex=\"0\"><div class=\"ds-tile-field\"></div><div class=\"ds-tile-in\"><span class=\"ds-mono-tag\">01 / Aquisição</span><h3>Gestão de Tráfego Pago</h3><div class=\"ds-reveal\"><p>Campanhas no Meta Ads e Google Ads estruturadas para alcançar quem tem intenção de comprar.</p></div><ul class=\"ds-tile-tags\"><li>Meta Ads</li><li>Google Ads</li></ul></div></article>",
+      "css": ".ds-tile { position:relative; min-height:280px; padding:2.2rem; display:flex; flex-direction:column; justify-content:flex-end; overflow:hidden; background:#571a1e; isolation:isolate; } .ds-tile-field { position:absolute; inset:0; z-index:0; background-image: linear-gradient(133deg, #571a1e 0%, #571a1e 54%, #2a1210 54%, #2a1210 100%); transition:transform .8s cubic-bezier(.22,1,.36,1); } .ds-tile:hover .ds-tile-field, .ds-tile:focus-within .ds-tile-field { transform:scale(1.06); } .ds-tile::after { content:''; position:absolute; inset:0; z-index:1; background:linear-gradient(180deg, rgba(30,11,7,0) 30%, rgba(20,8,6,.86) 100%); } .ds-tile-in { position:relative; z-index:2; } .ds-mono-tag { font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.06em; text-transform:uppercase; color:#91b2dd; opacity:.85; } .ds-tile h3 { font-family:'Cormorant Garamond',Georgia,serif; font-size:1.7rem; margin-top:.6rem; color:#fdf6ee; max-width:20ch; } .ds-reveal { display:grid; grid-template-rows:0fr; transition:grid-template-rows .5s cubic-bezier(.22,1,.36,1); max-width:42ch; } .ds-tile:hover .ds-reveal, .ds-tile:focus-within .ds-reveal { grid-template-rows:1fr; } .ds-reveal p { overflow:hidden; opacity:0; transition:opacity .35s ease; font-size:.92rem; color:rgba(253,246,238,.78); padding-top:.7rem; margin:0; } .ds-tile:hover .ds-reveal p, .ds-tile:focus-within .ds-reveal p { opacity:1; transition-delay:.1s; } .ds-tile-tags { list-style:none; padding:0; margin:1rem 0 0; display:flex; flex-wrap:wrap; gap:.4rem; } .ds-tile-tags li { font-family:'IBM Plex Mono',monospace; font-size:.66rem; color:rgba(253,246,238,.52); border:1px solid rgba(253,246,238,.24); padding:.3rem .55rem; }"
+    },
+    {
+      "name": "Index Rail",
+      "kind": "nav",
+      "refersTo": "rail",
+      "description": "Fixed vertical roman-numeral index tracking scroll position, desktop only — the dossier's own table of contents.",
+      "html": "<nav class=\"ds-rail\" aria-label=\"Índice do dossiê\"><a href=\"#a\" class=\"ds-rail-active\">I<span>Diagnóstico</span></a><a href=\"#b\">II<span>Serviços</span></a></nav>",
+      "css": ".ds-rail { position:fixed; left:14px; top:50%; transform:translateY(-50%); display:flex; flex-direction:column; align-items:center; } .ds-rail a { position:relative; width:36px; height:36px; display:flex; align-items:center; justify-content:center; font-family:'IBM Plex Mono',monospace; font-size:.72rem; color:rgba(253,246,238,.52); text-decoration:none; transition:color .3s; } .ds-rail a::before { content:''; position:absolute; width:5px; height:5px; border-radius:50%; background:currentColor; left:50%; top:50%; transform:translate(-50%,-50%) scale(.5); opacity:.5; transition:transform .3s,opacity .3s; } .ds-rail a span { position:absolute; left:130%; top:50%; transform:translateY(-50%) translateX(-6px); white-space:nowrap; font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:.7rem; letter-spacing:.08em; text-transform:uppercase; color:rgba(253,246,238,.78); background:#150705; border:1px solid rgba(253,246,238,.14); padding:.4rem .7rem; opacity:0; pointer-events:none; transition:opacity .25s,transform .25s; } .ds-rail a:hover span, .ds-rail a:focus-visible span { opacity:1; transform:translateY(-50%) translateX(0); } .ds-rail-active { color:#91b2dd; } .ds-rail-active::before { transform:translate(-50%,-50%) scale(1); opacity:1; box-shadow:0 0 0 4px rgba(145,178,221,.1); }"
+    },
+    {
+      "name": "FAQ Accordion Item",
+      "kind": "custom",
+      "refersTo": "faq-accordion",
+      "description": "Native details/summary accordion, mono numeral, CSS-drawn chevron (no icon font).",
+      "html": "<details class=\"ds-faq\"><summary><span class=\"ds-faq-n\">01</span>Quanto custa?</summary><div class=\"ds-faq-resp\">Depende do porte da empresa e dos canais escolhidos.</div></details>",
+      "css": ".ds-faq { border-bottom:1px solid rgba(253,246,238,.14); background:#150705; } .ds-faq summary { list-style:none; cursor:pointer; padding:1.6rem 3.2rem 1.6rem 0; position:relative; display:flex; align-items:baseline; gap:1rem; font-family:'Cormorant Garamond',Georgia,serif; font-size:1.3rem; color:#fdf6ee; transition:color .25s; } .ds-faq summary::-webkit-details-marker { display:none; } .ds-faq-n { font-family:'IBM Plex Mono',monospace; font-size:.7rem; color:#91b2dd; flex:none; } .ds-faq summary:hover { color:#91b2dd; } .ds-faq summary::after { content:''; position:absolute; right:.4rem; top:1.9rem; width:10px; height:10px; border-right:1px solid #91b2dd; border-bottom:1px solid #91b2dd; transform:translateY(-50%) rotate(45deg); transition:transform .3s ease; } .ds-faq[open] summary::after { transform:translateY(-50%) rotate(-135deg); } .ds-faq-resp { padding:0 3.2rem 1.8rem 2.6rem; color:rgba(253,246,238,.52); font-size:.97rem; max-width:70ch; }"
+    },
+    {
+      "name": "WhatsApp Floating Action",
+      "kind": "button",
+      "refersTo": "fab-whatsapp",
+      "description": "The only two-part-shadow, fully circular, fixed-position control in the system.",
+      "html": "<a class=\"ds-zap\" href=\"#\" aria-label=\"Falar no WhatsApp\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"26\" height=\"26\" aria-hidden=\"true\"><path d=\"M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.86 1.21 3.06c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.71 2-1.4.25-.69.25-1.28.17-1.4-.07-.13-.27-.2-.57-.35zM12.04 2C6.58 2 2.13 6.44 2.13 11.9c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.38a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.65-1.03-5.13-2.9-7A9.82 9.82 0 0 0 12.04 2z\"/></svg></a>",
+      "css": ".ds-zap { position:fixed; right:20px; bottom:20px; width:54px; height:54px; border-radius:50%; background:#571a1e; border:1px solid #91b2dd; color:#91b2dd; display:flex; align-items:center; justify-content:center; box-shadow:0 10px 30px rgba(0,0,0,.4); transition:transform .3s,background .3s,color .3s; } .ds-zap:hover, .ds-zap:focus-visible { transform:translateY(-3px); background:#91b2dd; color:#571a1e; } .ds-zap:focus-visible { outline:2px solid #fdf6ee; outline-offset:3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Bound Dossier",
+    "overview": "Gamenna's site is built as a document a client would be handed and read cover to cover, not a scrolling brochure of same-size cards. Every section is a numbered exhibit (roman numeral folio, mono-numeral ledger row) inside a single running index, tracked in real time by a fixed rail at the left edge of the viewport. The palette is close and material — vinho (wine), cacau (near-black cocoa ground), creme (paper) — with a single cool azul-aço accent that behaves like a rubber stamp or a highlighter pulled across a printed page: it marks the active index item, the italic word in the headline, the price figure, and nothing else at rest.\n\nThe aesthetic philosophy is restraint through structure, not through minimalism-for-its-own-sake: density comes from information architecture (ledger rows, indexed tiles, a persistent numeral rail) rather than from visual noise. Confirmed visual rejections carried from the build: no radial-gradient halos or glows anywhere (color transitions are hard-edged — linear or conic blocks with abrupt stops, or clip-path diagonals), no decorative eyebrow label sitting directly above a heading as a teaser device, no stock icon-font glyphs, and no photography or fabricated client proof.",
+    "keyCharacteristics": [
+      "A fixed roman-numeral index rail (desktop only) that tracks scroll position and mirrors the section order",
+      "Hairline-ruled ledger rows replace card grids for problems, pricing tiers, and process steps",
+      "An asymmetric 12-column \"peça\" tile index for services, each tile a hard-edged duotone/conic color-block standing in for a product photo",
+      "A giant outline-only (stroke, no fill) roman numeral opens every numbered section",
+      "A rotated script signature-stamp marks the hero and the closing CTA like a notary mark"
+    ],
+    "rules": [
+      { "name": "The One Stamp Rule", "body": "Azul aço is the only cool color and the only color used to mean \"active\" or \"emphasized.\" It never appears as a large fill — its rarity is what makes it read as a mark of authority rather than a UI accent.", "section": "colors" },
+      { "name": "The No-Halo Rule", "body": "No radial gradients anywhere in the system. Depth and color transition are built from hard-edged clip-path polygons and linear/conic gradients with abrupt stops. A soft glow was found and removed in finish review because it read as generic AI-template polish.", "section": "colors" },
+      { "name": "The Ledger-Figure Rule", "body": "Any number that represents sequence, index, or money is always set in IBM Plex Mono, never in the serif or sans. This is the one hard rule that makes the dossier read as ledgered rather than decorated.", "section": "typography" },
+      { "name": "The Outline Numeral Rule", "body": "The giant per-section folio numeral is never filled — it is set in italic Cormorant Garamond with text-stroke only, so it reads as a watermark/pagination mark rather than a headline competing with the actual section heading.", "section": "typography" },
+      { "name": "The Flat-Page Rule", "body": "No card, tile, or row carries a resting shadow. If something needs to read as raised, alternate the section's flat background tone or use a hairline border — never a blur.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do set every numeral that represents sequence, index, or money in IBM Plex Mono (The Ledger-Figure Rule).",
+      "Do build section-to-section depth with alternating flat background tone (cacau/cacau-2/creme) and hairline rules, never with shadows.",
+      "Do use hard-edged clip-path polygons or linear/conic gradients with abrupt stops for any decorative color field; treat a feathered or radial gradient as a defect to fix, not a style to reuse.",
+      "Do keep azul aço rare — active/emphasis marker only, never a resting background fill.",
+      "Do open a numbered section with the outline-only giant folio numeral beside the .h2, keeping the numeral itself unfilled."
+    ],
+    "donts": [
+      "Don't introduce a same-size icon+heading+text card grid for services, pricing, problems, or process — use a ledger row or the asymmetric tile index instead; the whole thesis of this build is refusing that pattern.",
+      "Don't place a short all-caps teaser label directly above a heading as a generic eyebrow. The system's mono-tag/numeral labels are index citations that are part of the dossier's own numbering scheme, confirmed in finish review — they are not a license to add a decorative eyebrow line to a new heading that isn't part of that indexing system.",
+      "Don't use icon-font glyphs anywhere; all iconography is hand-drawn CSS or inline SVG.",
+      "Don't add photography, client logos, or testimonial cards; no such assets exist and none should be fabricated.",
+      "Don't give a card, row, or tile a resting shadow; if elevation is needed, invert to a solid fill instead."
+    ]
+  }
+}
