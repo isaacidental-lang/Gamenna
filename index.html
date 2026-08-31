@@ -277,6 +277,19 @@ header.solid{background:rgba(21,7,5,.88);backdrop-filter:blur(14px);border-botto
   .tile .reveal p{opacity:1}
 }
 
+/* ---------- trabalhos (peças reais em vídeo) ---------- */
+.trabalhos{background:var(--cacau)}
+.trabalhos-tiles.tiles{margin-top:3.4rem}
+.trabalhos-tiles .tile:nth-child(1){grid-column:span 7}
+.trabalhos-tiles .tile:nth-child(2){grid-column:span 5}
+.trabalhos-tiles .tile:nth-child(3){grid-column:span 12;min-height:340px}
+.tile .field-video{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:760px){ .trabalhos-tiles .tile:nth-child(n){min-height:260px} }
+.bastidores{margin-top:3rem;border-top:1px solid var(--linha);padding-top:2.2rem}
+.bastidores-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:1.4rem}
+.bastidores-grid video{width:100%;display:block;background:var(--cacau-2);border:1px solid var(--linha)}
+@media (max-width:760px){ .bastidores-grid{grid-template-columns:1fr} }
+
 /* ---------- investimento (ledger de planos) ---------- */
 .planos{background:var(--creme);color:var(--vinho)}
 .planos .folio .num{-webkit-text-stroke-color:var(--linha-escura)}
@@ -464,10 +477,11 @@ provenance.
     <nav class="nav-links" id="menu">
       <a href="#diagnostico"><span class="n">I</span> Diagnóstico</a>
       <a href="#servicos"><span class="n">II</span> Serviços</a>
-      <a href="#planos"><span class="n">III</span> Investimento</a>
-      <a href="#processo"><span class="n">IV</span> Como funciona</a>
-      <a href="#agencia"><span class="n">V</span> A agência</a>
-      <a href="#faq"><span class="n">VI</span> Perguntas</a>
+      <a href="#trabalhos"><span class="n">III</span> Trabalhos</a>
+      <a href="#planos"><span class="n">IV</span> Investimento</a>
+      <a href="#processo"><span class="n">V</span> Como funciona</a>
+      <a href="#agencia"><span class="n">VI</span> A agência</a>
+      <a href="#faq"><span class="n">VII</span> Perguntas</a>
     </nav>
   </div>
 </header>
@@ -475,10 +489,11 @@ provenance.
 <nav class="rail" aria-label="Índice do dossiê">
   <a href="#diagnostico" data-rail>I<span>Diagnóstico</span></a>
   <a href="#servicos" data-rail>II<span>Serviços</span></a>
-  <a href="#planos" data-rail>III<span>Investimento</span></a>
-  <a href="#processo" data-rail>IV<span>Como funciona</span></a>
-  <a href="#agencia" data-rail>V<span>A agência</span></a>
-  <a href="#faq" data-rail>VI<span>Perguntas</span></a>
+  <a href="#trabalhos" data-rail>III<span>Trabalhos</span></a>
+  <a href="#planos" data-rail>IV<span>Investimento</span></a>
+  <a href="#processo" data-rail>V<span>Como funciona</span></a>
+  <a href="#agencia" data-rail>VI<span>A agência</span></a>
+  <a href="#faq" data-rail>VII<span>Perguntas</span></a>
 </nav>
 
 <main>
@@ -597,10 +612,54 @@ provenance.
   </div>
 </section>
 
-<!-- ============ III. INVESTIMENTO ============ -->
+<!-- ============ III. TRABALHOS ============ -->
+<section class="sec trabalhos" id="trabalhos">
+  <div class="wrap">
+    <div class="folio rv"><span class="num">III</span><div><h2 class="h2">O que a gente já<br>colocou no ar</h2></div></div>
+    <p class="lede rv">Peças reais, feitas para clientes de verdade. Sem case fictício, sem print de banco de imagem.</p>
+
+    <div class="tiles trabalhos-tiles">
+      <article class="tile rv" tabindex="0">
+        <video class="field field-video" src="midia/trabalhos/reel-0812.mp4" muted loop playsinline autoplay preload="metadata"></video>
+        <div class="tile-in">
+          <span class="mono-tag">Peça 01 / 03</span>
+          <h3>Direção e captação</h3>
+          <div class="reveal"><p>Roteiro, gravação e edição feitos por nós, do briefing à entrega — peça pronta para rodar em campanha.</p></div>
+        </div>
+      </article>
+      <article class="tile rv" tabindex="0">
+        <video class="field field-video" src="midia/trabalhos/reel-evelyn.mp4" muted loop playsinline autoplay preload="metadata"></video>
+        <div class="tile-in">
+          <span class="mono-tag">Peça 02 / 03</span>
+          <h3>Conteúdo para redes</h3>
+          <div class="reveal"><p>Produção recorrente de conteúdo, pensada para manter a conta ativa e com uma linha visual só.</p></div>
+        </div>
+      </article>
+      <article class="tile rv" tabindex="0">
+        <video class="field field-video" src="midia/trabalhos/reel-erro-mais-caro.mp4" muted loop playsinline autoplay preload="metadata"></video>
+        <div class="tile-in">
+          <span class="mono-tag">Peça 03 / 03</span>
+          <h3>Roteiro autoral</h3>
+          <div class="reveal"><p>Conteúdo de autoridade escrito e editado pela Gamenna, no tom de quem realmente entende do assunto.</p></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="bastidores rv">
+      <p class="mono-tag">Bastidores</p>
+      <p class="lede" style="margin-top:.5rem">O trabalho sendo feito, sem edição por cima.</p>
+      <div class="bastidores-grid">
+        <video controls playsinline preload="metadata" src="midia/trabalhos/bastidores-01.mp4"></video>
+        <video controls playsinline preload="metadata" src="midia/trabalhos/bastidores-02.mp4"></video>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IV. INVESTIMENTO ============ -->
 <section class="sec planos" id="planos">
   <div class="wrap">
-    <div class="folio rv"><span class="num">III</span><div><h2 class="h2">Quatro níveis de parceria</h2></div></div>
+    <div class="folio rv"><span class="num">IV</span><div><h2 class="h2">Quatro níveis de parceria</h2></div></div>
     <p class="lede rv">Cada plano parte de um momento diferente do negócio. A escolha sai do diagnóstico, nunca de um cardápio fechado antes da gente conhecer a sua operação.</p>
 
     <div class="invest">
@@ -633,10 +692,10 @@ provenance.
   </div>
 </section>
 
-<!-- ============ IV. PROCESSO ============ -->
+<!-- ============ V. PROCESSO ============ -->
 <section class="sec processo" id="processo">
   <div class="wrap">
-    <div class="folio rv"><span class="num">IV</span><div><h2 class="h2">Da primeira conversa<br>à campanha no ar</h2></div></div>
+    <div class="folio rv"><span class="num">V</span><div><h2 class="h2">Da primeira conversa<br>à campanha no ar</h2></div></div>
     <p class="lede rv">Um processo curto, sem etapa desnecessária e sem promessa que não dá para cumprir.</p>
 
     <div class="passos">
@@ -664,11 +723,11 @@ provenance.
   </div>
 </section>
 
-<!-- ============ V. A AGÊNCIA ============ -->
+<!-- ============ VI. A AGÊNCIA ============ -->
 <section class="sec agencia" id="agencia">
   <div class="wrap ag-grid">
     <div class="ag-texto">
-      <div class="folio rv"><span class="num">V</span><div><h2 class="h2">Trabalho técnico,<br>conversa honesta</h2></div></div>
+      <div class="folio rv"><span class="num">VI</span><div><h2 class="h2">Trabalho técnico,<br>conversa honesta</h2></div></div>
       <p class="lede rv">A Gamenna nasceu em Indaiatuba e atende pequenas e médias empresas de todo o Brasil, em setores como energia solar, imobiliário, estética, alimentação e serviços profissionais.</p>
       <p class="rv" style="margin-top:1.15rem;color:var(--creme-78)">Somos uma estrutura enxuta, e isso é vantagem: as decisões saem rápido, nada se perde em camadas de intermediário e você conversa com quem realmente cuida da sua conta. Marketing não é sorte nem mágica, é pesquisa, execução cuidadosa, medição e ajuste.</p>
       <div class="hero-cta rv" style="margin-top:2.2rem">
@@ -696,10 +755,10 @@ provenance.
   </div>
 </section>
 
-<!-- ============ VI. PERGUNTAS ============ -->
+<!-- ============ VII. PERGUNTAS ============ -->
 <section class="sec faq" id="faq">
   <div class="wrap">
-    <div class="folio rv"><span class="num">VI</span><div><h2 class="h2">Perguntas que a gente<br>ouve toda semana</h2></div></div>
+    <div class="folio rv"><span class="num">VII</span><div><h2 class="h2">Perguntas que a gente<br>ouve toda semana</h2></div></div>
 
     <div class="faq-list rv">
       <details>
@@ -876,7 +935,7 @@ provenance.
   // ---- índice / rail: destaca a seção ativa (mesma técnica, sem depender de
   // quanto ainda dá para rolar) ----
   var railLinks = gsap.utils.toArray('.rail a');
-  var sectionIds = ['diagnostico','servicos','planos','processo','agencia','faq'];
+  var sectionIds = ['diagnostico','servicos','trabalhos','planos','processo','agencia','faq'];
   var railIO = new IntersectionObserver(function(entries){
     entries.forEach(function(entry){
       if(!entry.isIntersecting) return;

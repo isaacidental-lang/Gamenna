@@ -44,7 +44,9 @@ Confirmed and explicitly pinned by the user (liked as-is, do not replace):
 
 ## Evidence on Hand
 
-The incumbent site (`index.html` before this redesign, preserved in git history) is real, user-approved copy for every section: hero, "o que costuma travar" (3 problem cards), 6 services, 4 pricing tiers, 4-step process, agency/about + 4 values, 7 FAQ entries, closing CTA, footer. No photography, video, or client logos were supplied — none should be fabricated; the redesign must work with typography, color, motion, and abstract/generative visuals rather than staged photos unless the user provides real imagery later.
+The incumbent site (`index.html` before this redesign, preserved in git history) is real, user-approved copy for every section: hero, "o que costuma travar" (3 problem cards), 6 services, 4 pricing tiers, 4-step process, agency/about + 4 values, 7 FAQ entries, closing CTA, footer. No photography, video, or client logos were supplied at first — the redesign initially worked with typography, color, motion, and abstract/generative visuals in place of staged photos.
+
+Real work samples arrived after the initial ship and now populate `III. Trabalhos`, at `midia/trabalhos/`: three finished video pieces (`reel-0812.mp4`, `reel-evelyn.mp4`, `reel-erro-mais-caro.mp4`) and two unedited behind-the-scenes clips (`bastidores-01.mp4`, `bastidores-02.mp4`). Captions on these were written generically by service category (direction/capture, recurring content, authored content) because the user did not confirm which specific client or campaign each belongs to — do not upgrade these to named-client claims without that confirmation. Four still images the user also referenced in the same message (a furniture retailer campaign, two dental/aesthetics clinic campaigns, and a brand-identity mood board) were shown inline in chat but never arrived as retrievable files, so they are not yet on disk or in the build; they still need to be resupplied as file attachments.
 
 ## Product Principles
 
